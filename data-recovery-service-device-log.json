@@ -1,0 +1,658 @@
+[
+  {
+    "role": "wal_recovery",
+    "turn": 1,
+    "seconds": 1.07,
+    "t0": 1795531004.5,
+    "seq": 3987,
+    "node": "synco"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 1,
+    "seconds": 1.53,
+    "t0": 1795531004.5,
+    "seq": 3986,
+    "node": "jiuwen"
+  },
+  {
+    "role": "merge_support",
+    "turn": 1,
+    "seconds": 2.01,
+    "t0": 1795531004.5,
+    "seq": 3988,
+    "node": "admin"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 2,
+    "seconds": 0.93,
+    "t0": 1795531005.6,
+    "seq": 3989,
+    "node": "jiuwen"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 2,
+    "seconds": 0.77,
+    "t0": 1795531006.0,
+    "seq": 3990,
+    "node": "synco"
+  },
+  {
+    "role": "merge_support",
+    "turn": 2,
+    "seconds": 1.76,
+    "t0": 1795531006.5,
+    "seq": 3991,
+    "node": "jiuwen"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 3,
+    "seconds": 1.56,
+    "t0": 1795531006.8,
+    "seq": 3993,
+    "node": "synco"
+  },
+  {
+    "role": "merge_support",
+    "turn": 3,
+    "seconds": 1.08,
+    "t0": 1795531008.3,
+    "seq": 3994,
+    "node": "jiuwen"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 4,
+    "seconds": 1.28,
+    "t0": 1795531008.4,
+    "seq": 3995,
+    "node": "synco"
+  },
+  {
+    "role": "merge_support",
+    "turn": 4,
+    "seconds": 1.19,
+    "t0": 1795531009.4,
+    "seq": 3996,
+    "node": "jiuwen"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 3,
+    "seconds": 4.91,
+    "t0": 1795531006.5,
+    "seq": 3992,
+    "node": "admin"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 4,
+    "seconds": 2.36,
+    "t0": 1795531011.4,
+    "seq": 3998,
+    "node": "jiuwen"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 5,
+    "seconds": 0.71,
+    "t0": 1795531013.8,
+    "seq": 4000,
+    "node": "jiuwen"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 6,
+    "seconds": 0.76,
+    "t0": 1795531014.6,
+    "seq": 4001,
+    "node": "jiuwen"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 5,
+    "seconds": 5.75,
+    "t0": 1795531009.8,
+    "seq": 3997,
+    "node": "synco"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 6,
+    "seconds": 2.13,
+    "t0": 1795531015.7,
+    "seq": 4003,
+    "node": "synco"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 7,
+    "seconds": 2.92,
+    "t0": 1795531015.4,
+    "seq": 4002,
+    "node": "jiuwen"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 7,
+    "seconds": 2.38,
+    "t0": 1795531017.9,
+    "seq": 4004,
+    "node": "synco"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 8,
+    "seconds": 1.27,
+    "t0": 1795531020.4,
+    "seq": 4006,
+    "node": "synco"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 8,
+    "seconds": 3.6,
+    "t0": 1795531018.4,
+    "seq": 4005,
+    "node": "jiuwen"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 9,
+    "seconds": 1.84,
+    "t0": 1795531021.8,
+    "seq": 4007,
+    "node": "synco"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 10,
+    "seconds": 1.18,
+    "t0": 1795531023.8,
+    "seq": 4009,
+    "node": "synco"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 11,
+    "seconds": 2.0,
+    "t0": 1795531025.1,
+    "seq": 4010,
+    "node": "synco"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 9,
+    "seconds": 5.08,
+    "t0": 1795531022.1,
+    "seq": 4008,
+    "node": "jiuwen"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 12,
+    "seconds": 2.66,
+    "t0": 1795531027.2,
+    "seq": 4011,
+    "node": "jiuwen"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 13,
+    "seconds": 1.85,
+    "t0": 1795531030.0,
+    "seq": 4013,
+    "node": "jiuwen"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 14,
+    "seconds": 1.66,
+    "t0": 1795531031.9,
+    "seq": 4014,
+    "node": "jiuwen"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 15,
+    "seconds": 1.6,
+    "t0": 1795531033.7,
+    "seq": 4015,
+    "node": "jiuwen"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 10,
+    "seconds": 8.91,
+    "t0": 1795531027.4,
+    "seq": 4012,
+    "node": "synco"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 16,
+    "seconds": 1.51,
+    "t0": 1795531035.4,
+    "seq": 4016,
+    "node": "jiuwen"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 17,
+    "seconds": 1.6,
+    "t0": 1795531037.1,
+    "seq": 4018,
+    "node": "jiuwen"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 11,
+    "seconds": 2.91,
+    "t0": 1795531036.4,
+    "seq": 4017,
+    "node": "synco"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 12,
+    "seconds": 0.97,
+    "t0": 1795531039.4,
+    "seq": 4020,
+    "node": "synco"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 18,
+    "seconds": 1.68,
+    "t0": 1795531038.8,
+    "seq": 4019,
+    "node": "jiuwen"
+  },
+  {
+    "role": "merge_support",
+    "turn": 5,
+    "seconds": 30.81,
+    "t0": 1795531011.5,
+    "seq": 3999,
+    "node": "admin"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 19,
+    "seconds": 1.9,
+    "t0": 1795531040.6,
+    "seq": 4022,
+    "node": "synco"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 13,
+    "seconds": 3.6,
+    "t0": 1795531040.5,
+    "seq": 4021,
+    "node": "jiuwen"
+  },
+  {
+    "role": "merge_support",
+    "turn": 6,
+    "seconds": 2.87,
+    "t0": 1795531042.3,
+    "seq": 4023,
+    "node": "admin"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 14,
+    "seconds": 1.58,
+    "t0": 1795531044.2,
+    "seq": 4025,
+    "node": "jiuwen"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 15,
+    "seconds": 1.42,
+    "t0": 1795531045.9,
+    "seq": 4026,
+    "node": "jiuwen"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 16,
+    "seconds": 1.42,
+    "t0": 1795531047.5,
+    "seq": 4028,
+    "node": "jiuwen"
+  },
+  {
+    "role": "merge_support",
+    "turn": 7,
+    "seconds": 2.85,
+    "t0": 1795531046.2,
+    "seq": 4027,
+    "node": "admin"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 17,
+    "seconds": 1.88,
+    "t0": 1795531049.0,
+    "seq": 4029,
+    "node": "jiuwen"
+  },
+  {
+    "role": "merge_support",
+    "turn": 8,
+    "seconds": 1.18,
+    "t0": 1795531050.0,
+    "seq": 4030,
+    "node": "admin"
+  },
+  {
+    "role": "merge_support",
+    "turn": 9,
+    "seconds": 0.84,
+    "t0": 1795531051.1,
+    "seq": 4032,
+    "node": "admin"
+  },
+  {
+    "role": "checkpoint_recovery",
+    "turn": 20,
+    "seconds": 9.42,
+    "t0": 1795531042.6,
+    "seq": 4024,
+    "node": "synco"
+  },
+  {
+    "role": "merge_support",
+    "turn": 10,
+    "seconds": 2.88,
+    "t0": 1795531052.0,
+    "seq": 4033,
+    "node": "synco"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 18,
+    "seconds": 4.01,
+    "t0": 1795531051.0,
+    "seq": 4031,
+    "node": "jiuwen"
+  },
+  {
+    "role": "merge_support",
+    "turn": 11,
+    "seconds": 1.01,
+    "t0": 1795531055.0,
+    "seq": 4034,
+    "node": "admin"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 19,
+    "seconds": 24.13,
+    "t0": 1795531055.1,
+    "seq": 4035,
+    "node": "admin"
+  },
+  {
+    "role": "merge_support",
+    "turn": 12,
+    "seconds": 24.59,
+    "t0": 1795531056.0,
+    "seq": 4036,
+    "node": "admin"
+  },
+  {
+    "role": "merge_support",
+    "turn": 13,
+    "seconds": 1.08,
+    "t0": 1795531080.7,
+    "seq": 4038,
+    "node": "synco"
+  },
+  {
+    "role": "merge_support",
+    "turn": 14,
+    "seconds": 1.51,
+    "t0": 1795531081.8,
+    "seq": 4039,
+    "node": "synco"
+  },
+  {
+    "role": "merge_support",
+    "turn": 15,
+    "seconds": 0.86,
+    "t0": 1795531083.4,
+    "seq": 4040,
+    "node": "synco"
+  },
+  {
+    "role": "merge_support",
+    "turn": 16,
+    "seconds": 0.67,
+    "t0": 1795531084.4,
+    "seq": 4041,
+    "node": "synco"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 20,
+    "seconds": 5.99,
+    "t0": 1795531079.4,
+    "seq": 4037,
+    "node": "jiuwen"
+  },
+  {
+    "role": "merge_support",
+    "turn": 17,
+    "seconds": 0.79,
+    "t0": 1795531085.0,
+    "seq": 4042,
+    "node": "synco"
+  },
+  {
+    "role": "merge_support",
+    "turn": 18,
+    "seconds": 0.83,
+    "t0": 1795531086.0,
+    "seq": 4044,
+    "node": "synco"
+  },
+  {
+    "role": "merge_support",
+    "turn": 19,
+    "seconds": 2.05,
+    "t0": 1795531086.9,
+    "seq": 4045,
+    "node": "synco"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 21,
+    "seconds": 5.84,
+    "t0": 1795531085.5,
+    "seq": 4043,
+    "node": "jiuwen"
+  },
+  {
+    "role": "merge_support",
+    "turn": 20,
+    "seconds": 2.94,
+    "t0": 1795531089.8,
+    "seq": 4046,
+    "node": "admin"
+  },
+  {
+    "role": "merge_support",
+    "turn": 21,
+    "seconds": 8.13,
+    "t0": 1795531092.9,
+    "seq": 4048,
+    "node": "synco"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 22,
+    "seconds": 9.86,
+    "t0": 1795531091.4,
+    "seq": 4047,
+    "node": "admin"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 23,
+    "seconds": 1.4,
+    "t0": 1795531101.4,
+    "seq": 4049,
+    "node": "jiuwen"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 24,
+    "seconds": 3.53,
+    "t0": 1795531102.9,
+    "seq": 4050,
+    "node": "jiuwen"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 25,
+    "seconds": 3.25,
+    "t0": 1795531106.5,
+    "seq": 4051,
+    "node": "synco"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 26,
+    "seconds": 2.41,
+    "t0": 1795531109.9,
+    "seq": 4052,
+    "node": "admin"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 27,
+    "seconds": 3.93,
+    "t0": 1795531112.4,
+    "seq": 4053,
+    "node": "jiuwen"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 28,
+    "seconds": 1.05,
+    "t0": 1795531116.3,
+    "seq": 4054,
+    "node": "synco"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 29,
+    "seconds": 6.86,
+    "t0": 1795531117.5,
+    "seq": 4055,
+    "node": "synco"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 30,
+    "seconds": 2.53,
+    "t0": 1795531124.4,
+    "seq": 4056,
+    "node": "admin"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 31,
+    "seconds": 6.36,
+    "t0": 1795531216.9,
+    "seq": 4057,
+    "node": "jiuwen"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 32,
+    "seconds": 1.53,
+    "t0": 1795531223.3,
+    "seq": 4058,
+    "node": "synco"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 33,
+    "seconds": 8.81,
+    "t0": 1795531225.0,
+    "seq": 4059,
+    "node": "synco"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 34,
+    "seconds": 1.78,
+    "t0": 1795531233.8,
+    "seq": 4060,
+    "node": "jiuwen"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 35,
+    "seconds": 8.35,
+    "t0": 1795531235.7,
+    "seq": 4061,
+    "node": "admin"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 36,
+    "seconds": 1.24,
+    "t0": 1795531244.1,
+    "seq": 4062,
+    "node": "jiuwen"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 37,
+    "seconds": 4.11,
+    "t0": 1795531245.5,
+    "seq": 4063,
+    "node": "jiuwen"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 38,
+    "seconds": 2.29,
+    "t0": 1795531249.6,
+    "seq": 4064,
+    "node": "synco"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 39,
+    "seconds": 6.26,
+    "t0": 1795531252.0,
+    "seq": 4065,
+    "node": "synco"
+  },
+  {
+    "role": "wal_recovery",
+    "turn": 40,
+    "seconds": 1.56,
+    "t0": 1795531258.3,
+    "seq": 4066,
+    "node": "jiuwen"
+  },
+  {
+    "role": "main",
+    "turn": 1,
+    "seconds": 2.03,
+    "t0": 1795531260.0,
+    "seq": 4067,
+    "node": "jiuwen"
+  }
+]

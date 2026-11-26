@@ -1,0 +1,1250 @@
+[
+  {
+    "role": "app_state_reader_A",
+    "turn": 1,
+    "seconds": 0.84,
+    "t0": 1795532342.3,
+    "seq": 4144,
+    "node": "jiuwen"
+  },
+  {
+    "role": "app_state_reader_B",
+    "turn": 1,
+    "seconds": 0.99,
+    "t0": 1795532342.3,
+    "seq": 4145,
+    "node": "synco"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 1,
+    "seconds": 1.66,
+    "t0": 1795532342.3,
+    "seq": 4146,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 1,
+    "seconds": 1.99,
+    "t0": 1795532342.3,
+    "seq": 4148,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 1,
+    "seconds": 2.18,
+    "t0": 1795532342.3,
+    "seq": 4147,
+    "node": "jiuwen"
+  },
+  {
+    "role": "app_state_reader_B",
+    "turn": 2,
+    "seconds": 1.79,
+    "t0": 1795532343.3,
+    "seq": 4151,
+    "node": "synco"
+  },
+  {
+    "role": "app_state_reader_A",
+    "turn": 2,
+    "seconds": 2.01,
+    "t0": 1795532343.1,
+    "seq": 4150,
+    "node": "jiuwen"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 2,
+    "seconds": 1.36,
+    "t0": 1795532344.5,
+    "seq": 4154,
+    "node": "jiuwen"
+  },
+  {
+    "role": "action_planner",
+    "turn": 2,
+    "seconds": 1.61,
+    "t0": 1795532344.3,
+    "seq": 4153,
+    "node": "synco"
+  },
+  {
+    "role": "world_state_validator",
+    "turn": 1,
+    "seconds": 3.83,
+    "t0": 1795532342.3,
+    "seq": 4149,
+    "node": "admin"
+  },
+  {
+    "role": "app_state_reader_A",
+    "turn": 3,
+    "seconds": 1.46,
+    "t0": 1795532345.2,
+    "seq": 4156,
+    "node": "jiuwen"
+  },
+  {
+    "role": "app_state_reader_B",
+    "turn": 3,
+    "seconds": 1.75,
+    "t0": 1795532345.1,
+    "seq": 4155,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 3,
+    "seconds": 1.54,
+    "t0": 1795532345.8,
+    "seq": 4157,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 2,
+    "seconds": 3.45,
+    "t0": 1795532344.0,
+    "seq": 4152,
+    "node": "admin"
+  },
+  {
+    "role": "app_state_reader_A",
+    "turn": 4,
+    "seconds": 1.58,
+    "t0": 1795532346.6,
+    "seq": 4160,
+    "node": "jiuwen"
+  },
+  {
+    "role": "action_planner",
+    "turn": 3,
+    "seconds": 2.56,
+    "t0": 1795532345.9,
+    "seq": 4158,
+    "node": "synco"
+  },
+  {
+    "role": "world_state_validator",
+    "turn": 2,
+    "seconds": 2.85,
+    "t0": 1795532346.1,
+    "seq": 4159,
+    "node": "admin"
+  },
+  {
+    "role": "app_state_reader_B",
+    "turn": 4,
+    "seconds": 2.49,
+    "t0": 1795532346.9,
+    "seq": 4161,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 4,
+    "seconds": 2.55,
+    "t0": 1795532347.4,
+    "seq": 4162,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 3,
+    "seconds": 2.93,
+    "t0": 1795532347.4,
+    "seq": 4163,
+    "node": "admin"
+  },
+  {
+    "role": "app_state_reader_A",
+    "turn": 5,
+    "seconds": 2.53,
+    "t0": 1795532348.2,
+    "seq": 4164,
+    "node": "jiuwen"
+  },
+  {
+    "role": "action_planner",
+    "turn": 4,
+    "seconds": 2.43,
+    "t0": 1795532348.5,
+    "seq": 4165,
+    "node": "synco"
+  },
+  {
+    "role": "app_state_reader_B",
+    "turn": 5,
+    "seconds": 2.54,
+    "t0": 1795532349.3,
+    "seq": 4167,
+    "node": "synco"
+  },
+  {
+    "role": "world_state_validator",
+    "turn": 3,
+    "seconds": 3.23,
+    "t0": 1795532349.0,
+    "seq": 4166,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 4,
+    "seconds": 2.13,
+    "t0": 1795532350.3,
+    "seq": 4169,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 5,
+    "seconds": 2.6,
+    "t0": 1795532350.9,
+    "seq": 4171,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 5,
+    "seconds": 3.77,
+    "t0": 1795532350.0,
+    "seq": 4168,
+    "node": "jiuwen"
+  },
+  {
+    "role": "app_state_reader_A",
+    "turn": 6,
+    "seconds": 3.62,
+    "t0": 1795532350.8,
+    "seq": 4170,
+    "node": "admin"
+  },
+  {
+    "role": "app_state_reader_B",
+    "turn": 6,
+    "seconds": 2.58,
+    "t0": 1795532351.9,
+    "seq": 4172,
+    "node": "synco"
+  },
+  {
+    "role": "world_state_validator",
+    "turn": 4,
+    "seconds": 2.54,
+    "t0": 1795532352.3,
+    "seq": 4173,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 5,
+    "seconds": 2.93,
+    "t0": 1795532352.5,
+    "seq": 4174,
+    "node": "admin"
+  },
+  {
+    "role": "app_state_reader_A",
+    "turn": 7,
+    "seconds": 1.86,
+    "t0": 1795532354.4,
+    "seq": 4177,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 6,
+    "seconds": 2.74,
+    "t0": 1795532353.6,
+    "seq": 4175,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 6,
+    "seconds": 2.55,
+    "t0": 1795532353.8,
+    "seq": 4176,
+    "node": "jiuwen"
+  },
+  {
+    "role": "app_state_reader_B",
+    "turn": 7,
+    "seconds": 2.66,
+    "t0": 1795532354.5,
+    "seq": 4178,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 6,
+    "seconds": 1.79,
+    "t0": 1795532355.4,
+    "seq": 4180,
+    "node": "admin"
+  },
+  {
+    "role": "app_state_reader_A",
+    "turn": 8,
+    "seconds": 1.07,
+    "t0": 1795532356.3,
+    "seq": 4182,
+    "node": "synco"
+  },
+  {
+    "role": "world_state_validator",
+    "turn": 5,
+    "seconds": 3.33,
+    "t0": 1795532354.8,
+    "seq": 4179,
+    "node": "jiuwen"
+  },
+  {
+    "role": "app_state_reader_B",
+    "turn": 8,
+    "seconds": 1.82,
+    "t0": 1795532357.2,
+    "seq": 4184,
+    "node": "synco"
+  },
+  {
+    "role": "app_state_reader_A",
+    "turn": 9,
+    "seconds": 2.21,
+    "t0": 1795532357.4,
+    "seq": 4186,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 7,
+    "seconds": 3.39,
+    "t0": 1795532356.3,
+    "seq": 4183,
+    "node": "jiuwen"
+  },
+  {
+    "role": "app_state_reader_B",
+    "turn": 9,
+    "seconds": 1.24,
+    "t0": 1795532359.0,
+    "seq": 4188,
+    "node": "synco"
+  },
+  {
+    "role": "app_state_reader_A",
+    "turn": 10,
+    "seconds": 1.25,
+    "t0": 1795532359.7,
+    "seq": 4189,
+    "node": "synco"
+  },
+  {
+    "role": "action_planner",
+    "turn": 7,
+    "seconds": 4.65,
+    "t0": 1795532356.3,
+    "seq": 4181,
+    "node": "admin"
+  },
+  {
+    "role": "app_state_reader_B",
+    "turn": 10,
+    "seconds": 1.25,
+    "t0": 1795532360.3,
+    "seq": 4191,
+    "node": "synco"
+  },
+  {
+    "role": "world_state_validator",
+    "turn": 6,
+    "seconds": 3.61,
+    "t0": 1795532358.2,
+    "seq": 4187,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 7,
+    "seconds": 4.65,
+    "t0": 1795532357.3,
+    "seq": 4185,
+    "node": "admin"
+  },
+  {
+    "role": "app_state_reader_A",
+    "turn": 11,
+    "seconds": 1.18,
+    "t0": 1795532361.0,
+    "seq": 4192,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 8,
+    "seconds": 2.73,
+    "t0": 1795532359.8,
+    "seq": 4190,
+    "node": "jiuwen"
+  },
+  {
+    "role": "app_state_reader_B",
+    "turn": 11,
+    "seconds": 1.16,
+    "t0": 1795532361.6,
+    "seq": 4194,
+    "node": "synco"
+  },
+  {
+    "role": "action_planner",
+    "turn": 8,
+    "seconds": 1.75,
+    "t0": 1795532361.0,
+    "seq": 4193,
+    "node": "admin"
+  },
+  {
+    "role": "app_state_reader_A",
+    "turn": 12,
+    "seconds": 1.15,
+    "t0": 1795532362.2,
+    "seq": 4197,
+    "node": "synco"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 8,
+    "seconds": 1.71,
+    "t0": 1795532361.9,
+    "seq": 4196,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 9,
+    "seconds": 1.38,
+    "t0": 1795532362.8,
+    "seq": 4200,
+    "node": "admin"
+  },
+  {
+    "role": "app_state_reader_A",
+    "turn": 13,
+    "seconds": 1.31,
+    "t0": 1795532363.4,
+    "seq": 4201,
+    "node": "synco"
+  },
+  {
+    "role": "world_state_validator",
+    "turn": 7,
+    "seconds": 3.03,
+    "t0": 1795532361.8,
+    "seq": 4195,
+    "node": "jiuwen"
+  },
+  {
+    "role": "action_planner",
+    "turn": 10,
+    "seconds": 1.79,
+    "t0": 1795532364.2,
+    "seq": 4203,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 9,
+    "seconds": 3.85,
+    "t0": 1795532362.5,
+    "seq": 4198,
+    "node": "jiuwen"
+  },
+  {
+    "role": "app_state_reader_B",
+    "turn": 12,
+    "seconds": 4.85,
+    "t0": 1795532362.8,
+    "seq": 4199,
+    "node": "synco"
+  },
+  {
+    "role": "action_planner",
+    "turn": 11,
+    "seconds": 2.32,
+    "t0": 1795532366.0,
+    "seq": 4205,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 9,
+    "seconds": 5.16,
+    "t0": 1795532363.7,
+    "seq": 4202,
+    "node": "admin"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 10,
+    "seconds": 2.9,
+    "t0": 1795532366.4,
+    "seq": 4206,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 10,
+    "seconds": 0.96,
+    "t0": 1795532368.9,
+    "seq": 4209,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 12,
+    "seconds": 1.88,
+    "t0": 1795532368.3,
+    "seq": 4208,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 11,
+    "seconds": 0.91,
+    "t0": 1795532369.8,
+    "seq": 4211,
+    "node": "admin"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 11,
+    "seconds": 1.76,
+    "t0": 1795532369.3,
+    "seq": 4210,
+    "node": "jiuwen"
+  },
+  {
+    "role": "app_state_reader_A",
+    "turn": 14,
+    "seconds": 6.6,
+    "t0": 1795532364.7,
+    "seq": 4204,
+    "node": "synco"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 12,
+    "seconds": 0.9,
+    "t0": 1795532370.8,
+    "seq": 4213,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 13,
+    "seconds": 1.67,
+    "t0": 1795532370.2,
+    "seq": 4212,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 13,
+    "seconds": 1.22,
+    "t0": 1795532371.7,
+    "seq": 4215,
+    "node": "admin"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 12,
+    "seconds": 1.8,
+    "t0": 1795532371.2,
+    "seq": 4214,
+    "node": "jiuwen"
+  },
+  {
+    "role": "app_state_reader_B",
+    "turn": 13,
+    "seconds": 5.88,
+    "t0": 1795532367.6,
+    "seq": 4207,
+    "node": "synco"
+  },
+  {
+    "role": "action_planner",
+    "turn": 14,
+    "seconds": 1.83,
+    "t0": 1795532371.9,
+    "seq": 4216,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 14,
+    "seconds": 0.97,
+    "t0": 1795532373.0,
+    "seq": 4217,
+    "node": "admin"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 13,
+    "seconds": 2.42,
+    "t0": 1795532373.1,
+    "seq": 4218,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 15,
+    "seconds": 1.53,
+    "t0": 1795532374.0,
+    "seq": 4221,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 15,
+    "seconds": 2.55,
+    "t0": 1795532373.8,
+    "seq": 4220,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 16,
+    "seconds": 1.01,
+    "t0": 1795532375.5,
+    "seq": 4222,
+    "node": "admin"
+  },
+  {
+    "role": "app_state_reader_B",
+    "turn": 14,
+    "seconds": 3.21,
+    "t0": 1795532373.5,
+    "seq": 4219,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 14,
+    "seconds": 1.93,
+    "t0": 1795532375.6,
+    "seq": 4223,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 17,
+    "seconds": 0.95,
+    "t0": 1795532376.6,
+    "seq": 4225,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 16,
+    "seconds": 1.93,
+    "t0": 1795532376.4,
+    "seq": 4224,
+    "node": "jiuwen"
+  },
+  {
+    "role": "action_planner",
+    "turn": 17,
+    "seconds": 0.87,
+    "t0": 1795532378.4,
+    "seq": 4228,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 18,
+    "seconds": 2.33,
+    "t0": 1795532377.5,
+    "seq": 4226,
+    "node": "synco"
+  },
+  {
+    "role": "action_planner",
+    "turn": 18,
+    "seconds": 0.96,
+    "t0": 1795532379.2,
+    "seq": 4229,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 19,
+    "seconds": 0.74,
+    "t0": 1795532379.9,
+    "seq": 4230,
+    "node": "synco"
+  },
+  {
+    "role": "action_planner",
+    "turn": 19,
+    "seconds": 0.69,
+    "t0": 1795532380.3,
+    "seq": 4231,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 20,
+    "seconds": 0.72,
+    "t0": 1795532380.7,
+    "seq": 4232,
+    "node": "synco"
+  },
+  {
+    "role": "action_planner",
+    "turn": 20,
+    "seconds": 0.96,
+    "t0": 1795532381.0,
+    "seq": 4233,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 21,
+    "seconds": 0.7,
+    "t0": 1795532381.4,
+    "seq": 4234,
+    "node": "synco"
+  },
+  {
+    "role": "action_planner",
+    "turn": 21,
+    "seconds": 0.97,
+    "t0": 1795532381.9,
+    "seq": 4235,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 22,
+    "seconds": 0.78,
+    "t0": 1795532382.2,
+    "seq": 4236,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 15,
+    "seconds": 5.92,
+    "t0": 1795532377.6,
+    "seq": 4227,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 22,
+    "seconds": 0.69,
+    "t0": 1795532382.9,
+    "seq": 4237,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 23,
+    "seconds": 0.78,
+    "t0": 1795532383.0,
+    "seq": 4238,
+    "node": "synco"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 24,
+    "seconds": 0.76,
+    "t0": 1795532383.8,
+    "seq": 4241,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 16,
+    "seconds": 1.53,
+    "t0": 1795532383.7,
+    "seq": 4240,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 23,
+    "seconds": 1.62,
+    "t0": 1795532383.6,
+    "seq": 4239,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 25,
+    "seconds": 0.78,
+    "t0": 1795532384.5,
+    "seq": 4242,
+    "node": "synco"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 26,
+    "seconds": 0.77,
+    "t0": 1795532385.3,
+    "seq": 4244,
+    "node": "synco"
+  },
+  {
+    "role": "action_planner",
+    "turn": 24,
+    "seconds": 0.97,
+    "t0": 1795532385.3,
+    "seq": 4243,
+    "node": "jiuwen"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 17,
+    "seconds": 1.18,
+    "t0": 1795532385.3,
+    "seq": 4245,
+    "node": "admin"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 27,
+    "seconds": 0.78,
+    "t0": 1795532386.1,
+    "seq": 4246,
+    "node": "synco"
+  },
+  {
+    "role": "action_planner",
+    "turn": 25,
+    "seconds": 0.94,
+    "t0": 1795532386.3,
+    "seq": 4247,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 28,
+    "seconds": 0.78,
+    "t0": 1795532386.9,
+    "seq": 4249,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 18,
+    "seconds": 1.31,
+    "t0": 1795532386.5,
+    "seq": 4248,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 26,
+    "seconds": 0.96,
+    "t0": 1795532387.2,
+    "seq": 4250,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 29,
+    "seconds": 0.76,
+    "t0": 1795532387.7,
+    "seq": 4251,
+    "node": "synco"
+  },
+  {
+    "role": "action_planner",
+    "turn": 27,
+    "seconds": 0.95,
+    "t0": 1795532388.2,
+    "seq": 4253,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 30,
+    "seconds": 0.77,
+    "t0": 1795532388.5,
+    "seq": 4254,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 19,
+    "seconds": 1.43,
+    "t0": 1795532387.9,
+    "seq": 4252,
+    "node": "admin"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 31,
+    "seconds": 0.77,
+    "t0": 1795532389.3,
+    "seq": 4256,
+    "node": "synco"
+  },
+  {
+    "role": "action_planner",
+    "turn": 28,
+    "seconds": 0.96,
+    "t0": 1795532389.2,
+    "seq": 4255,
+    "node": "jiuwen"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 20,
+    "seconds": 1.42,
+    "t0": 1795532389.4,
+    "seq": 4257,
+    "node": "admin"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 32,
+    "seconds": 0.78,
+    "t0": 1795532390.1,
+    "seq": 4258,
+    "node": "synco"
+  },
+  {
+    "role": "action_planner",
+    "turn": 29,
+    "seconds": 0.97,
+    "t0": 1795532390.2,
+    "seq": 4259,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 33,
+    "seconds": 0.78,
+    "t0": 1795532390.9,
+    "seq": 4260,
+    "node": "synco"
+  },
+  {
+    "role": "action_planner",
+    "turn": 30,
+    "seconds": 0.96,
+    "t0": 1795532391.2,
+    "seq": 4262,
+    "node": "jiuwen"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 21,
+    "seconds": 1.46,
+    "t0": 1795532391.0,
+    "seq": 4261,
+    "node": "admin"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 34,
+    "seconds": 0.78,
+    "t0": 1795532391.7,
+    "seq": 4263,
+    "node": "synco"
+  },
+  {
+    "role": "action_planner",
+    "turn": 31,
+    "seconds": 0.99,
+    "t0": 1795532392.2,
+    "seq": 4264,
+    "node": "jiuwen"
+  },
+  {
+    "role": "action_planner",
+    "turn": 32,
+    "seconds": 0.96,
+    "t0": 1795532393.2,
+    "seq": 4267,
+    "node": "jiuwen"
+  },
+  {
+    "role": "action_planner",
+    "turn": 33,
+    "seconds": 0.95,
+    "t0": 1795532394.2,
+    "seq": 4268,
+    "node": "jiuwen"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 35,
+    "seconds": 2.74,
+    "t0": 1795532392.5,
+    "seq": 4266,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 34,
+    "seconds": 0.94,
+    "t0": 1795532395.1,
+    "seq": 4269,
+    "node": "jiuwen"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 22,
+    "seconds": 3.75,
+    "t0": 1795532392.5,
+    "seq": 4265,
+    "node": "synco"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 36,
+    "seconds": 1.11,
+    "t0": 1795532395.3,
+    "seq": 4270,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 35,
+    "seconds": 0.96,
+    "t0": 1795532396.1,
+    "seq": 4271,
+    "node": "jiuwen"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 23,
+    "seconds": 1.11,
+    "t0": 1795532396.4,
+    "seq": 4272,
+    "node": "synco"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 37,
+    "seconds": 1.11,
+    "t0": 1795532396.4,
+    "seq": 4273,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 36,
+    "seconds": 0.99,
+    "t0": 1795532397.1,
+    "seq": 4274,
+    "node": "jiuwen"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 24,
+    "seconds": 0.95,
+    "t0": 1795532397.5,
+    "seq": 4275,
+    "node": "synco"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 38,
+    "seconds": 1.13,
+    "t0": 1795532397.6,
+    "seq": 4276,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 37,
+    "seconds": 0.98,
+    "t0": 1795532398.2,
+    "seq": 4277,
+    "node": "jiuwen"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 25,
+    "seconds": 1.04,
+    "t0": 1795532398.5,
+    "seq": 4278,
+    "node": "synco"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 39,
+    "seconds": 1.14,
+    "t0": 1795532398.8,
+    "seq": 4279,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 38,
+    "seconds": 0.96,
+    "t0": 1795532399.2,
+    "seq": 4280,
+    "node": "jiuwen"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 26,
+    "seconds": 0.94,
+    "t0": 1795532399.7,
+    "seq": 4281,
+    "node": "synco"
+  },
+  {
+    "role": "contact_budget_reader",
+    "turn": 40,
+    "seconds": 1.11,
+    "t0": 1795532399.9,
+    "seq": 4282,
+    "node": "admin"
+  },
+  {
+    "role": "action_planner",
+    "turn": 39,
+    "seconds": 1.0,
+    "t0": 1795532400.2,
+    "seq": 4283,
+    "node": "jiuwen"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 27,
+    "seconds": 0.96,
+    "t0": 1795532400.7,
+    "seq": 4284,
+    "node": "synco"
+  },
+  {
+    "role": "action_planner",
+    "turn": 40,
+    "seconds": 0.97,
+    "t0": 1795532401.2,
+    "seq": 4285,
+    "node": "jiuwen"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 28,
+    "seconds": 0.84,
+    "t0": 1795532401.7,
+    "seq": 4286,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 29,
+    "seconds": 2.5,
+    "t0": 1795532402.7,
+    "seq": 4287,
+    "node": "admin"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 30,
+    "seconds": 0.94,
+    "t0": 1795532405.3,
+    "seq": 4288,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 31,
+    "seconds": 0.96,
+    "t0": 1795532406.3,
+    "seq": 4289,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 32,
+    "seconds": 2.34,
+    "t0": 1795532407.4,
+    "seq": 4290,
+    "node": "jiuwen"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 33,
+    "seconds": 0.97,
+    "t0": 1795532409.8,
+    "seq": 4291,
+    "node": "jiuwen"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 34,
+    "seconds": 1.0,
+    "t0": 1795532410.9,
+    "seq": 4292,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 35,
+    "seconds": 0.96,
+    "t0": 1795532412.1,
+    "seq": 4293,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 36,
+    "seconds": 1.01,
+    "t0": 1795532413.2,
+    "seq": 4294,
+    "node": "jiuwen"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 37,
+    "seconds": 0.98,
+    "t0": 1795532414.3,
+    "seq": 4295,
+    "node": "jiuwen"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 38,
+    "seconds": 1.01,
+    "t0": 1795532415.4,
+    "seq": 4296,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 39,
+    "seconds": 0.97,
+    "t0": 1795532416.5,
+    "seq": 4297,
+    "node": "synco"
+  },
+  {
+    "role": "event_monitor",
+    "turn": 40,
+    "seconds": 2.9,
+    "t0": 1795532417.6,
+    "seq": 4298,
+    "node": "admin"
+  },
+  {
+    "role": "main",
+    "turn": 1,
+    "seconds": 1.82,
+    "t0": 1795532420.6,
+    "seq": 4299,
+    "node": "synco"
+  }
+]

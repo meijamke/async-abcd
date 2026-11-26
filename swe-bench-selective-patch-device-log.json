@@ -1,0 +1,1930 @@
+[
+  {
+    "role": "core_patch_applier",
+    "turn": 1,
+    "seconds": 0.94,
+    "t0": 1795532834.3,
+    "seq": 4844,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 1,
+    "seconds": 0.96,
+    "t0": 1795532834.3,
+    "seq": 4845,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 1,
+    "seconds": 1.46,
+    "t0": 1795532834.3,
+    "seq": 4847,
+    "node": "admin"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 1,
+    "seconds": 1.87,
+    "t0": 1795532834.3,
+    "seq": 4849,
+    "node": "synco"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 1,
+    "seconds": 2.07,
+    "t0": 1795532834.3,
+    "seq": 4848,
+    "node": "jiuwen"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 2,
+    "seconds": 1.66,
+    "t0": 1795532835.2,
+    "seq": 4850,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 1,
+    "seconds": 2.84,
+    "t0": 1795532834.3,
+    "seq": 4846,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 2,
+    "seconds": 1.99,
+    "t0": 1795532835.3,
+    "seq": 4851,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 2,
+    "seconds": 1.44,
+    "t0": 1795532836.2,
+    "seq": 4853,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 2,
+    "seconds": 1.7,
+    "t0": 1795532836.4,
+    "seq": 4854,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 3,
+    "seconds": 1.53,
+    "t0": 1795532836.9,
+    "seq": 4855,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 2,
+    "seconds": 2.79,
+    "t0": 1795532835.8,
+    "seq": 4852,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 3,
+    "seconds": 1.66,
+    "t0": 1795532837.3,
+    "seq": 4857,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 2,
+    "seconds": 2.0,
+    "t0": 1795532837.1,
+    "seq": 4856,
+    "node": "jiuwen"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 3,
+    "seconds": 2.36,
+    "t0": 1795532837.6,
+    "seq": 4858,
+    "node": "jiuwen"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 4,
+    "seconds": 1.84,
+    "t0": 1795532838.5,
+    "seq": 4860,
+    "node": "admin"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 3,
+    "seconds": 2.36,
+    "t0": 1795532838.1,
+    "seq": 4859,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 3,
+    "seconds": 1.54,
+    "t0": 1795532839.1,
+    "seq": 4863,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 4,
+    "seconds": 2.34,
+    "t0": 1795532838.9,
+    "seq": 4862,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 4,
+    "seconds": 1.55,
+    "t0": 1795532840.0,
+    "seq": 4864,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 3,
+    "seconds": 3.19,
+    "t0": 1795532838.6,
+    "seq": 4861,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 4,
+    "seconds": 0.75,
+    "t0": 1795532841.8,
+    "seq": 4870,
+    "node": "admin"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 4,
+    "seconds": 2.24,
+    "t0": 1795532840.4,
+    "seq": 4866,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 5,
+    "seconds": 2.68,
+    "t0": 1795532840.3,
+    "seq": 4865,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 5,
+    "seconds": 0.72,
+    "t0": 1795532842.5,
+    "seq": 4871,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 5,
+    "seconds": 2.27,
+    "t0": 1795532841.3,
+    "seq": 4868,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 4,
+    "seconds": 3.09,
+    "t0": 1795532840.7,
+    "seq": 4867,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 6,
+    "seconds": 0.74,
+    "t0": 1795532843.2,
+    "seq": 4874,
+    "node": "admin"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 5,
+    "seconds": 2.46,
+    "t0": 1795532842.7,
+    "seq": 4872,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 5,
+    "seconds": 4.21,
+    "t0": 1795532841.6,
+    "seq": 4869,
+    "node": "jiuwen"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 6,
+    "seconds": 3.4,
+    "t0": 1795532843.0,
+    "seq": 4873,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 7,
+    "seconds": 3.57,
+    "t0": 1795532844.0,
+    "seq": 4877,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 6,
+    "seconds": 4.25,
+    "t0": 1795532843.6,
+    "seq": 4875,
+    "node": "synco"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 6,
+    "seconds": 3.34,
+    "t0": 1795532845.2,
+    "seq": 4878,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 5,
+    "seconds": 5.23,
+    "t0": 1795532843.8,
+    "seq": 4876,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 7,
+    "seconds": 1.37,
+    "t0": 1795532847.8,
+    "seq": 4882,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 7,
+    "seconds": 3.22,
+    "t0": 1795532846.4,
+    "seq": 4880,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 7,
+    "seconds": 1.22,
+    "t0": 1795532848.6,
+    "seq": 4883,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 6,
+    "seconds": 1.28,
+    "t0": 1795532849.0,
+    "seq": 4884,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 8,
+    "seconds": 1.24,
+    "t0": 1795532849.2,
+    "seq": 4885,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 6,
+    "seconds": 5.01,
+    "t0": 1795532845.8,
+    "seq": 4879,
+    "node": "admin"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 8,
+    "seconds": 1.25,
+    "t0": 1795532849.7,
+    "seq": 4886,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 8,
+    "seconds": 1.22,
+    "t0": 1795532849.8,
+    "seq": 4887,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 7,
+    "seconds": 1.26,
+    "t0": 1795532850.3,
+    "seq": 4888,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 9,
+    "seconds": 1.15,
+    "t0": 1795532850.5,
+    "seq": 4889,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 8,
+    "seconds": 4.48,
+    "t0": 1795532847.6,
+    "seq": 4881,
+    "node": "admin"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 9,
+    "seconds": 1.5,
+    "t0": 1795532850.9,
+    "seq": 4891,
+    "node": "jiuwen"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 7,
+    "seconds": 1.86,
+    "t0": 1795532850.9,
+    "seq": 4890,
+    "node": "admin"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 9,
+    "seconds": 1.73,
+    "t0": 1795532851.1,
+    "seq": 4892,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 8,
+    "seconds": 1.49,
+    "t0": 1795532851.6,
+    "seq": 4893,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 10,
+    "seconds": 1.76,
+    "t0": 1795532851.6,
+    "seq": 4894,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 9,
+    "seconds": 1.61,
+    "t0": 1795532852.1,
+    "seq": 4895,
+    "node": "admin"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 10,
+    "seconds": 1.32,
+    "t0": 1795532852.4,
+    "seq": 4896,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 10,
+    "seconds": 1.49,
+    "t0": 1795532852.9,
+    "seq": 4898,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 9,
+    "seconds": 1.26,
+    "t0": 1795532853.1,
+    "seq": 4899,
+    "node": "jiuwen"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 8,
+    "seconds": 1.93,
+    "t0": 1795532852.7,
+    "seq": 4897,
+    "node": "admin"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 11,
+    "seconds": 1.2,
+    "t0": 1795532853.8,
+    "seq": 4902,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 11,
+    "seconds": 1.58,
+    "t0": 1795532853.4,
+    "seq": 4900,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 10,
+    "seconds": 1.82,
+    "t0": 1795532853.7,
+    "seq": 4901,
+    "node": "admin"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 11,
+    "seconds": 1.35,
+    "t0": 1795532854.4,
+    "seq": 4903,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 10,
+    "seconds": 1.85,
+    "t0": 1795532854.4,
+    "seq": 4904,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 12,
+    "seconds": 1.29,
+    "t0": 1795532855.0,
+    "seq": 4907,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 9,
+    "seconds": 1.79,
+    "t0": 1795532854.7,
+    "seq": 4905,
+    "node": "admin"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 12,
+    "seconds": 1.96,
+    "t0": 1795532855.0,
+    "seq": 4906,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 12,
+    "seconds": 1.27,
+    "t0": 1795532855.7,
+    "seq": 4909,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 11,
+    "seconds": 1.79,
+    "t0": 1795532855.6,
+    "seq": 4908,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 13,
+    "seconds": 1.29,
+    "t0": 1795532856.3,
+    "seq": 4911,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 11,
+    "seconds": 1.4,
+    "t0": 1795532856.3,
+    "seq": 4910,
+    "node": "jiuwen"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 10,
+    "seconds": 1.72,
+    "t0": 1795532856.5,
+    "seq": 4912,
+    "node": "admin"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 13,
+    "seconds": 1.32,
+    "t0": 1795532857.0,
+    "seq": 4913,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 13,
+    "seconds": 1.28,
+    "t0": 1795532857.1,
+    "seq": 4914,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 12,
+    "seconds": 1.95,
+    "t0": 1795532857.4,
+    "seq": 4915,
+    "node": "admin"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 11,
+    "seconds": 2.0,
+    "t0": 1795532858.3,
+    "seq": 4918,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 12,
+    "seconds": 2.66,
+    "t0": 1795532857.7,
+    "seq": 4917,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 14,
+    "seconds": 3.22,
+    "t0": 1795532857.7,
+    "seq": 4916,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 14,
+    "seconds": 2.65,
+    "t0": 1795532858.4,
+    "seq": 4920,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 13,
+    "seconds": 1.97,
+    "t0": 1795532859.3,
+    "seq": 4921,
+    "node": "admin"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 14,
+    "seconds": 3.23,
+    "t0": 1795532858.3,
+    "seq": 4919,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 13,
+    "seconds": 1.34,
+    "t0": 1795532860.3,
+    "seq": 4923,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 12,
+    "seconds": 1.99,
+    "t0": 1795532860.3,
+    "seq": 4922,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 15,
+    "seconds": 1.38,
+    "t0": 1795532861.0,
+    "seq": 4924,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 15,
+    "seconds": 1.33,
+    "t0": 1795532861.1,
+    "seq": 4925,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 14,
+    "seconds": 1.29,
+    "t0": 1795532861.7,
+    "seq": 4928,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 15,
+    "seconds": 1.48,
+    "t0": 1795532861.6,
+    "seq": 4927,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 14,
+    "seconds": 2.03,
+    "t0": 1795532861.3,
+    "seq": 4926,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 16,
+    "seconds": 1.57,
+    "t0": 1795532862.5,
+    "seq": 4931,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 13,
+    "seconds": 1.99,
+    "t0": 1795532862.3,
+    "seq": 4929,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 15,
+    "seconds": 1.74,
+    "t0": 1795532863.0,
+    "seq": 4932,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 15,
+    "seconds": 1.77,
+    "t0": 1795532863.4,
+    "seq": 4934,
+    "node": "admin"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 16,
+    "seconds": 2.88,
+    "t0": 1795532862.4,
+    "seq": 4930,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 17,
+    "seconds": 1.47,
+    "t0": 1795532864.1,
+    "seq": 4935,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 16,
+    "seconds": 2.9,
+    "t0": 1795532863.1,
+    "seq": 4933,
+    "node": "jiuwen"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 14,
+    "seconds": 1.79,
+    "t0": 1795532864.3,
+    "seq": 4936,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 16,
+    "seconds": 1.48,
+    "t0": 1795532864.8,
+    "seq": 4937,
+    "node": "synco"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 17,
+    "seconds": 1.39,
+    "t0": 1795532865.3,
+    "seq": 4939,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 18,
+    "seconds": 1.32,
+    "t0": 1795532865.7,
+    "seq": 4940,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 16,
+    "seconds": 1.8,
+    "t0": 1795532865.2,
+    "seq": 4938,
+    "node": "admin"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 17,
+    "seconds": 1.39,
+    "t0": 1795532866.0,
+    "seq": 4941,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 17,
+    "seconds": 1.32,
+    "t0": 1795532866.3,
+    "seq": 4943,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 15,
+    "seconds": 1.8,
+    "t0": 1795532866.2,
+    "seq": 4942,
+    "node": "admin"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 18,
+    "seconds": 1.37,
+    "t0": 1795532866.8,
+    "seq": 4944,
+    "node": "jiuwen"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 18,
+    "seconds": 1.42,
+    "t0": 1795532867.5,
+    "seq": 4947,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 19,
+    "seconds": 1.44,
+    "t0": 1795532868.2,
+    "seq": 4950,
+    "node": "jiuwen"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 19,
+    "seconds": 1.44,
+    "t0": 1795532868.9,
+    "seq": 4951,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 17,
+    "seconds": 3.37,
+    "t0": 1795532867.0,
+    "seq": 4945,
+    "node": "synco"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 20,
+    "seconds": 1.44,
+    "t0": 1795532869.6,
+    "seq": 4952,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 18,
+    "seconds": 3.47,
+    "t0": 1795532867.7,
+    "seq": 4948,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 18,
+    "seconds": 1.41,
+    "t0": 1795532870.4,
+    "seq": 4954,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 20,
+    "seconds": 1.47,
+    "t0": 1795532870.4,
+    "seq": 4953,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 19,
+    "seconds": 0.67,
+    "t0": 1795532871.9,
+    "seq": 4956,
+    "node": "synco"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 21,
+    "seconds": 1.53,
+    "t0": 1795532871.1,
+    "seq": 4955,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 19,
+    "seconds": 6.15,
+    "t0": 1795532867.1,
+    "seq": 4946,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 20,
+    "seconds": 0.73,
+    "t0": 1795532872.6,
+    "seq": 4958,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 21,
+    "seconds": 1.53,
+    "t0": 1795532871.9,
+    "seq": 4957,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 21,
+    "seconds": 0.69,
+    "t0": 1795532873.3,
+    "seq": 4960,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 16,
+    "seconds": 6.12,
+    "t0": 1795532868.0,
+    "seq": 4949,
+    "node": "admin"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 22,
+    "seconds": 1.53,
+    "t0": 1795532872.6,
+    "seq": 4959,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 20,
+    "seconds": 1.53,
+    "t0": 1795532873.4,
+    "seq": 4961,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 22,
+    "seconds": 1.58,
+    "t0": 1795532873.5,
+    "seq": 4962,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 19,
+    "seconds": 1.73,
+    "t0": 1795532873.9,
+    "seq": 4963,
+    "node": "synco"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 23,
+    "seconds": 1.58,
+    "t0": 1795532874.2,
+    "seq": 4966,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 22,
+    "seconds": 1.97,
+    "t0": 1795532874.0,
+    "seq": 4964,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 21,
+    "seconds": 1.48,
+    "t0": 1795532875.0,
+    "seq": 4967,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 17,
+    "seconds": 2.9,
+    "t0": 1795532874.1,
+    "seq": 4965,
+    "node": "admin"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 23,
+    "seconds": 1.98,
+    "t0": 1795532875.1,
+    "seq": 4968,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 23,
+    "seconds": 1.13,
+    "t0": 1795532876.0,
+    "seq": 4970,
+    "node": "synco"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 24,
+    "seconds": 1.98,
+    "t0": 1795532875.8,
+    "seq": 4969,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 22,
+    "seconds": 1.42,
+    "t0": 1795532876.6,
+    "seq": 4971,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 18,
+    "seconds": 1.0,
+    "t0": 1795532877.1,
+    "seq": 4972,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 24,
+    "seconds": 1.46,
+    "t0": 1795532877.2,
+    "seq": 4974,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 19,
+    "seconds": 1.01,
+    "t0": 1795532878.1,
+    "seq": 4976,
+    "node": "admin"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 24,
+    "seconds": 2.08,
+    "t0": 1795532877.1,
+    "seq": 4973,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 23,
+    "seconds": 1.39,
+    "t0": 1795532878.1,
+    "seq": 4977,
+    "node": "synco"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 25,
+    "seconds": 2.1,
+    "t0": 1795532877.8,
+    "seq": 4975,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 25,
+    "seconds": 1.44,
+    "t0": 1795532878.7,
+    "seq": 4979,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 25,
+    "seconds": 1.68,
+    "t0": 1795532879.2,
+    "seq": 4981,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 24,
+    "seconds": 1.41,
+    "t0": 1795532879.6,
+    "seq": 4982,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 26,
+    "seconds": 1.49,
+    "t0": 1795532880.2,
+    "seq": 4984,
+    "node": "synco"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 26,
+    "seconds": 1.67,
+    "t0": 1795532880.0,
+    "seq": 4983,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 25,
+    "seconds": 1.43,
+    "t0": 1795532881.1,
+    "seq": 4986,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 26,
+    "seconds": 1.91,
+    "t0": 1795532881.0,
+    "seq": 4985,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 27,
+    "seconds": 1.98,
+    "t0": 1795532881.7,
+    "seq": 4988,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 20,
+    "seconds": 5.7,
+    "t0": 1795532878.3,
+    "seq": 4978,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 26,
+    "seconds": 1.95,
+    "t0": 1795532882.6,
+    "seq": 4989,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 20,
+    "seconds": 5.93,
+    "t0": 1795532879.1,
+    "seq": 4980,
+    "node": "admin"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 28,
+    "seconds": 1.58,
+    "t0": 1795532883.7,
+    "seq": 4991,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 21,
+    "seconds": 0.99,
+    "t0": 1795532885.0,
+    "seq": 4993,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 27,
+    "seconds": 1.51,
+    "t0": 1795532884.7,
+    "seq": 4992,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 27,
+    "seconds": 4.89,
+    "t0": 1795532881.7,
+    "seq": 4987,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 29,
+    "seconds": 1.61,
+    "t0": 1795532885.3,
+    "seq": 4994,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 22,
+    "seconds": 0.99,
+    "t0": 1795532886.0,
+    "seq": 4995,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 28,
+    "seconds": 1.47,
+    "t0": 1795532886.3,
+    "seq": 4996,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 27,
+    "seconds": 4.92,
+    "t0": 1795532882.9,
+    "seq": 4990,
+    "node": "jiuwen"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 23,
+    "seconds": 0.97,
+    "t0": 1795532887.1,
+    "seq": 4999,
+    "node": "admin"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 30,
+    "seconds": 1.56,
+    "t0": 1795532886.9,
+    "seq": 4998,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 28,
+    "seconds": 2.18,
+    "t0": 1795532886.6,
+    "seq": 4997,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 21,
+    "seconds": 2.01,
+    "t0": 1795532887.3,
+    "seq": 5000,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 29,
+    "seconds": 1.49,
+    "t0": 1795532887.9,
+    "seq": 5002,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 28,
+    "seconds": 2.2,
+    "t0": 1795532887.8,
+    "seq": 5001,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 31,
+    "seconds": 1.57,
+    "t0": 1795532888.5,
+    "seq": 5004,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 24,
+    "seconds": 2.2,
+    "t0": 1795532888.1,
+    "seq": 5003,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 29,
+    "seconds": 1.86,
+    "t0": 1795532888.8,
+    "seq": 5005,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 30,
+    "seconds": 1.47,
+    "t0": 1795532889.5,
+    "seq": 5006,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 25,
+    "seconds": 0.99,
+    "t0": 1795532890.3,
+    "seq": 5009,
+    "node": "admin"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 32,
+    "seconds": 1.52,
+    "t0": 1795532890.1,
+    "seq": 5008,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 29,
+    "seconds": 1.86,
+    "t0": 1795532890.1,
+    "seq": 5007,
+    "node": "jiuwen"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 26,
+    "seconds": 0.99,
+    "t0": 1795532891.3,
+    "seq": 5012,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 31,
+    "seconds": 1.45,
+    "t0": 1795532891.1,
+    "seq": 5011,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 30,
+    "seconds": 1.93,
+    "t0": 1795532890.7,
+    "seq": 5010,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 33,
+    "seconds": 1.59,
+    "t0": 1795532891.7,
+    "seq": 5013,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 30,
+    "seconds": 1.91,
+    "t0": 1795532892.0,
+    "seq": 5014,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 22,
+    "seconds": 1.98,
+    "t0": 1795532892.3,
+    "seq": 5015,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 31,
+    "seconds": 1.83,
+    "t0": 1795532892.6,
+    "seq": 5018,
+    "node": "synco"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 34,
+    "seconds": 1.88,
+    "t0": 1795532893.3,
+    "seq": 5019,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 27,
+    "seconds": 2.89,
+    "t0": 1795532892.3,
+    "seq": 5016,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 32,
+    "seconds": 3.27,
+    "t0": 1795532892.6,
+    "seq": 5017,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 32,
+    "seconds": 1.5,
+    "t0": 1795532894.5,
+    "seq": 5022,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 23,
+    "seconds": 2.42,
+    "t0": 1795532894.2,
+    "seq": 5021,
+    "node": "admin"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 31,
+    "seconds": 3.26,
+    "t0": 1795532893.9,
+    "seq": 5020,
+    "node": "jiuwen"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 28,
+    "seconds": 2.39,
+    "t0": 1795532895.2,
+    "seq": 5024,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 33,
+    "seconds": 2.18,
+    "t0": 1795532896.0,
+    "seq": 5025,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 35,
+    "seconds": 3.63,
+    "t0": 1795532895.2,
+    "seq": 5023,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 24,
+    "seconds": 2.59,
+    "t0": 1795532896.8,
+    "seq": 5027,
+    "node": "admin"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 32,
+    "seconds": 2.23,
+    "t0": 1795532897.2,
+    "seq": 5028,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 33,
+    "seconds": 3.83,
+    "t0": 1795532896.0,
+    "seq": 5026,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 29,
+    "seconds": 2.68,
+    "t0": 1795532897.6,
+    "seq": 5029,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 34,
+    "seconds": 2.11,
+    "t0": 1795532898.2,
+    "seq": 5030,
+    "node": "jiuwen"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 30,
+    "seconds": 1.0,
+    "t0": 1795532900.3,
+    "seq": 5034,
+    "node": "admin"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 33,
+    "seconds": 2.15,
+    "t0": 1795532899.5,
+    "seq": 5032,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 36,
+    "seconds": 3.33,
+    "t0": 1795532898.9,
+    "seq": 5031,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 31,
+    "seconds": 0.99,
+    "t0": 1795532901.4,
+    "seq": 5036,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 35,
+    "seconds": 2.12,
+    "t0": 1795532900.3,
+    "seq": 5035,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 34,
+    "seconds": 3.23,
+    "t0": 1795532900.0,
+    "seq": 5033,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 34,
+    "seconds": 2.11,
+    "t0": 1795532901.6,
+    "seq": 5037,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 37,
+    "seconds": 1.73,
+    "t0": 1795532902.3,
+    "seq": 5039,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 36,
+    "seconds": 2.11,
+    "t0": 1795532902.5,
+    "seq": 5041,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 35,
+    "seconds": 1.59,
+    "t0": 1795532903.3,
+    "seq": 5042,
+    "node": "synco"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 38,
+    "seconds": 1.64,
+    "t0": 1795532904.1,
+    "seq": 5044,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 35,
+    "seconds": 2.08,
+    "t0": 1795532903.8,
+    "seq": 5043,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 25,
+    "seconds": 4.03,
+    "t0": 1795532902.0,
+    "seq": 5038,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 36,
+    "seconds": 1.66,
+    "t0": 1795532905.0,
+    "seq": 5046,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 37,
+    "seconds": 2.11,
+    "t0": 1795532904.6,
+    "seq": 5045,
+    "node": "jiuwen"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 32,
+    "seconds": 4.67,
+    "t0": 1795532902.4,
+    "seq": 5040,
+    "node": "admin"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 39,
+    "seconds": 1.69,
+    "t0": 1795532905.8,
+    "seq": 5047,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 36,
+    "seconds": 2.09,
+    "t0": 1795532905.9,
+    "seq": 5048,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 37,
+    "seconds": 1.62,
+    "t0": 1795532906.7,
+    "seq": 5051,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 26,
+    "seconds": 2.28,
+    "t0": 1795532906.1,
+    "seq": 5049,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 38,
+    "seconds": 2.13,
+    "t0": 1795532906.7,
+    "seq": 5050,
+    "node": "jiuwen"
+  },
+  {
+    "role": "patch_integrator",
+    "turn": 40,
+    "seconds": 1.71,
+    "t0": 1795532907.5,
+    "seq": 5053,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 33,
+    "seconds": 2.34,
+    "t0": 1795532907.1,
+    "seq": 5052,
+    "node": "admin"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 37,
+    "seconds": 2.1,
+    "t0": 1795532908.0,
+    "seq": 5054,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 38,
+    "seconds": 1.69,
+    "t0": 1795532908.5,
+    "seq": 5055,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 27,
+    "seconds": 1.6,
+    "t0": 1795532908.9,
+    "seq": 5057,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 39,
+    "seconds": 2.14,
+    "t0": 1795532908.8,
+    "seq": 5056,
+    "node": "jiuwen"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 38,
+    "seconds": 2.12,
+    "t0": 1795532910.2,
+    "seq": 5059,
+    "node": "jiuwen"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 34,
+    "seconds": 4.0,
+    "t0": 1795532909.4,
+    "seq": 5058,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 39,
+    "seconds": 1.33,
+    "t0": 1795532912.3,
+    "seq": 5062,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 39,
+    "seconds": 4.0,
+    "t0": 1795532910.3,
+    "seq": 5060,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_C_runner",
+    "turn": 40,
+    "seconds": 3.67,
+    "t0": 1795532911.0,
+    "seq": 5061,
+    "node": "admin"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 35,
+    "seconds": 1.56,
+    "t0": 1795532913.4,
+    "seq": 5064,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 28,
+    "seconds": 2.83,
+    "t0": 1795532913.1,
+    "seq": 5063,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_A_runner",
+    "turn": 40,
+    "seconds": 1.47,
+    "t0": 1795532914.5,
+    "seq": 5066,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 36,
+    "seconds": 1.21,
+    "t0": 1795532915.0,
+    "seq": 5067,
+    "node": "admin"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 37,
+    "seconds": 0.78,
+    "t0": 1795532916.3,
+    "seq": 5068,
+    "node": "synco"
+  },
+  {
+    "role": "core_patch_applier",
+    "turn": 40,
+    "seconds": 3.57,
+    "t0": 1795532913.7,
+    "seq": 5065,
+    "node": "jiuwen"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 38,
+    "seconds": 0.69,
+    "t0": 1795532917.1,
+    "seq": 5069,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 29,
+    "seconds": 1.87,
+    "t0": 1795532918.8,
+    "seq": 5071,
+    "node": "synco"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 39,
+    "seconds": 3.4,
+    "t0": 1795532917.8,
+    "seq": 5070,
+    "node": "jiuwen"
+  },
+  {
+    "role": "regression_validator",
+    "turn": 40,
+    "seconds": 1.25,
+    "t0": 1795532921.3,
+    "seq": 5072,
+    "node": "admin"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 30,
+    "seconds": 1.05,
+    "t0": 1795532923.5,
+    "seq": 5073,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 31,
+    "seconds": 1.18,
+    "t0": 1795532927.4,
+    "seq": 5074,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 32,
+    "seconds": 1.14,
+    "t0": 1795532931.3,
+    "seq": 5075,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 33,
+    "seconds": 1.68,
+    "t0": 1795532935.2,
+    "seq": 5076,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 34,
+    "seconds": 1.18,
+    "t0": 1795532936.9,
+    "seq": 5077,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 35,
+    "seconds": 2.73,
+    "t0": 1795532940.6,
+    "seq": 5078,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 36,
+    "seconds": 2.76,
+    "t0": 1795532946.0,
+    "seq": 5079,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 37,
+    "seconds": 2.25,
+    "t0": 1795532951.4,
+    "seq": 5080,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 38,
+    "seconds": 2.22,
+    "t0": 1795532956.2,
+    "seq": 5081,
+    "node": "synco"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 39,
+    "seconds": 2.26,
+    "t0": 1795532960.9,
+    "seq": 5082,
+    "node": "jiuwen"
+  },
+  {
+    "role": "test_module_B_runner",
+    "turn": 40,
+    "seconds": 2.35,
+    "t0": 1795532965.6,
+    "seq": 5083,
+    "node": "synco"
+  },
+  {
+    "role": "main",
+    "turn": 1,
+    "seconds": 0.44,
+    "t0": 1795532970.5,
+    "seq": 5084,
+    "node": "jiuwen"
+  }
+]

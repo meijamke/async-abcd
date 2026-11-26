@@ -1,0 +1,1554 @@
+[
+  {
+    "role": "bucket1_optimizer",
+    "turn": 1,
+    "seconds": 1.16,
+    "t0": 1795532623.9,
+    "seq": 4650,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 1,
+    "seconds": 2.1,
+    "t0": 1795532623.9,
+    "seq": 4652,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 1,
+    "seconds": 2.26,
+    "t0": 1795532623.9,
+    "seq": 4651,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 1,
+    "seconds": 3.3,
+    "t0": 1795532623.9,
+    "seq": 4654,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 2,
+    "seconds": 2.62,
+    "t0": 1795532625.0,
+    "seq": 4655,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 2,
+    "seconds": 2.58,
+    "t0": 1795532626.0,
+    "seq": 4656,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 3,
+    "seconds": 1.07,
+    "t0": 1795532627.7,
+    "seq": 4659,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 4,
+    "seconds": 0.77,
+    "t0": 1795532628.8,
+    "seq": 4661,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 2,
+    "seconds": 3.87,
+    "t0": 1795532626.1,
+    "seq": 4657,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 1,
+    "seconds": 6.16,
+    "t0": 1795532623.9,
+    "seq": 4653,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 5,
+    "seconds": 0.52,
+    "t0": 1795532629.6,
+    "seq": 4662,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 3,
+    "seconds": 1.02,
+    "t0": 1795532630.0,
+    "seq": 4664,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 2,
+    "seconds": 1.37,
+    "t0": 1795532630.0,
+    "seq": 4663,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 2,
+    "seconds": 4.4,
+    "t0": 1795532627.2,
+    "seq": 4658,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 3,
+    "seconds": 0.57,
+    "t0": 1795532631.4,
+    "seq": 4667,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 6,
+    "seconds": 1.91,
+    "t0": 1795532630.1,
+    "seq": 4665,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 4,
+    "seconds": 0.53,
+    "t0": 1795532632.0,
+    "seq": 4669,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 4,
+    "seconds": 1.78,
+    "t0": 1795532631.1,
+    "seq": 4666,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 5,
+    "seconds": 0.57,
+    "t0": 1795532632.9,
+    "seq": 4672,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 5,
+    "seconds": 1.19,
+    "t0": 1795532632.5,
+    "seq": 4671,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 6,
+    "seconds": 0.74,
+    "t0": 1795532633.7,
+    "seq": 4674,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 6,
+    "seconds": 1.39,
+    "t0": 1795532633.5,
+    "seq": 4673,
+    "node": "jiuwen"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 3,
+    "seconds": 6.29,
+    "t0": 1795532628.6,
+    "seq": 4660,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 7,
+    "seconds": 0.62,
+    "t0": 1795532634.5,
+    "seq": 4675,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 8,
+    "seconds": 0.65,
+    "t0": 1795532635.1,
+    "seq": 4678,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 4,
+    "seconds": 1.74,
+    "t0": 1795532634.9,
+    "seq": 4676,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 9,
+    "seconds": 1.26,
+    "t0": 1795532635.8,
+    "seq": 4679,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 7,
+    "seconds": 2.42,
+    "t0": 1795532634.9,
+    "seq": 4677,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 3,
+    "seconds": 5.99,
+    "t0": 1795532631.6,
+    "seq": 4668,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 10,
+    "seconds": 0.68,
+    "t0": 1795532637.1,
+    "seq": 4681,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 5,
+    "seconds": 1.33,
+    "t0": 1795532636.6,
+    "seq": 4680,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 8,
+    "seconds": 1.28,
+    "t0": 1795532637.3,
+    "seq": 4682,
+    "node": "jiuwen"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 6,
+    "seconds": 1.21,
+    "t0": 1795532638.0,
+    "seq": 4685,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 4,
+    "seconds": 1.73,
+    "t0": 1795532637.6,
+    "seq": 4683,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 9,
+    "seconds": 1.51,
+    "t0": 1795532638.6,
+    "seq": 4686,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 7,
+    "seconds": 8.63,
+    "t0": 1795532632.0,
+    "seq": 4670,
+    "node": "admin"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 7,
+    "seconds": 1.49,
+    "t0": 1795532639.3,
+    "seq": 4687,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 11,
+    "seconds": 3.38,
+    "t0": 1795532637.8,
+    "seq": 4684,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 10,
+    "seconds": 1.4,
+    "t0": 1795532640.2,
+    "seq": 4689,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 8,
+    "seconds": 1.03,
+    "t0": 1795532640.7,
+    "seq": 4690,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 5,
+    "seconds": 2.48,
+    "t0": 1795532639.3,
+    "seq": 4688,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 8,
+    "seconds": 1.54,
+    "t0": 1795532640.8,
+    "seq": 4691,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 9,
+    "seconds": 0.98,
+    "t0": 1795532641.8,
+    "seq": 4694,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 12,
+    "seconds": 1.72,
+    "t0": 1795532641.2,
+    "seq": 4692,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 11,
+    "seconds": 1.49,
+    "t0": 1795532641.6,
+    "seq": 4693,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 6,
+    "seconds": 1.79,
+    "t0": 1795532641.8,
+    "seq": 4695,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 10,
+    "seconds": 1.1,
+    "t0": 1795532642.8,
+    "seq": 4697,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 13,
+    "seconds": 1.25,
+    "t0": 1795532643.0,
+    "seq": 4698,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 7,
+    "seconds": 1.11,
+    "t0": 1795532643.6,
+    "seq": 4700,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 11,
+    "seconds": 1.12,
+    "t0": 1795532643.9,
+    "seq": 4701,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 14,
+    "seconds": 1.08,
+    "t0": 1795532644.3,
+    "seq": 4702,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 8,
+    "seconds": 1.18,
+    "t0": 1795532644.8,
+    "seq": 4703,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 12,
+    "seconds": 1.07,
+    "t0": 1795532645.1,
+    "seq": 4704,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 15,
+    "seconds": 1.21,
+    "t0": 1795532645.5,
+    "seq": 4705,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 9,
+    "seconds": 4.81,
+    "t0": 1795532642.3,
+    "seq": 4696,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 13,
+    "seconds": 1.07,
+    "t0": 1795532646.2,
+    "seq": 4707,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 9,
+    "seconds": 1.94,
+    "t0": 1795532646.0,
+    "seq": 4706,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 12,
+    "seconds": 4.78,
+    "t0": 1795532643.1,
+    "seq": 4699,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 14,
+    "seconds": 1.09,
+    "t0": 1795532647.3,
+    "seq": 4710,
+    "node": "admin"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 10,
+    "seconds": 1.78,
+    "t0": 1795532647.2,
+    "seq": 4709,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 15,
+    "seconds": 1.09,
+    "t0": 1795532648.5,
+    "seq": 4713,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 16,
+    "seconds": 3.74,
+    "t0": 1795532646.8,
+    "seq": 4708,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 16,
+    "seconds": 1.06,
+    "t0": 1795532649.6,
+    "seq": 4715,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 10,
+    "seconds": 2.92,
+    "t0": 1795532647.9,
+    "seq": 4711,
+    "node": "jiuwen"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 11,
+    "seconds": 2.69,
+    "t0": 1795532649.0,
+    "seq": 4714,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 17,
+    "seconds": 1.09,
+    "t0": 1795532650.8,
+    "seq": 4717,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 11,
+    "seconds": 1.45,
+    "t0": 1795532650.9,
+    "seq": 4718,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 13,
+    "seconds": 4.92,
+    "t0": 1795532647.9,
+    "seq": 4712,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 18,
+    "seconds": 1.1,
+    "t0": 1795532651.9,
+    "seq": 4720,
+    "node": "admin"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 12,
+    "seconds": 1.54,
+    "t0": 1795532651.7,
+    "seq": 4719,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 17,
+    "seconds": 3.26,
+    "t0": 1795532650.6,
+    "seq": 4716,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 19,
+    "seconds": 1.1,
+    "t0": 1795532653.1,
+    "seq": 4723,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 12,
+    "seconds": 2.19,
+    "t0": 1795532652.4,
+    "seq": 4721,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 14,
+    "seconds": 1.76,
+    "t0": 1795532652.9,
+    "seq": 4722,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 13,
+    "seconds": 1.85,
+    "t0": 1795532653.4,
+    "seq": 4724,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 18,
+    "seconds": 1.41,
+    "t0": 1795532653.9,
+    "seq": 4725,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 20,
+    "seconds": 1.1,
+    "t0": 1795532654.3,
+    "seq": 4726,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 13,
+    "seconds": 1.37,
+    "t0": 1795532654.6,
+    "seq": 4727,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 15,
+    "seconds": 1.4,
+    "t0": 1795532654.7,
+    "seq": 4728,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 14,
+    "seconds": 1.3,
+    "t0": 1795532655.2,
+    "seq": 4729,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 21,
+    "seconds": 1.73,
+    "t0": 1795532655.5,
+    "seq": 4731,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 14,
+    "seconds": 1.3,
+    "t0": 1795532655.9,
+    "seq": 4732,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 19,
+    "seconds": 2.58,
+    "t0": 1795532655.3,
+    "seq": 4730,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 16,
+    "seconds": 2.54,
+    "t0": 1795532656.1,
+    "seq": 4733,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 22,
+    "seconds": 1.49,
+    "t0": 1795532657.2,
+    "seq": 4735,
+    "node": "admin"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 15,
+    "seconds": 4.59,
+    "t0": 1795532656.6,
+    "seq": 4734,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 15,
+    "seconds": 4.67,
+    "t0": 1795532657.2,
+    "seq": 4736,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 20,
+    "seconds": 4.42,
+    "t0": 1795532657.9,
+    "seq": 4737,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 16,
+    "seconds": 2.02,
+    "t0": 1795532661.2,
+    "seq": 4740,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 16,
+    "seconds": 2.23,
+    "t0": 1795532662.0,
+    "seq": 4741,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 17,
+    "seconds": 6.37,
+    "t0": 1795532658.7,
+    "seq": 4738,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 23,
+    "seconds": 6.35,
+    "t0": 1795532658.7,
+    "seq": 4739,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 17,
+    "seconds": 1.82,
+    "t0": 1795532663.2,
+    "seq": 4743,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 17,
+    "seconds": 1.83,
+    "t0": 1795532664.4,
+    "seq": 4744,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 24,
+    "seconds": 1.21,
+    "t0": 1795532665.1,
+    "seq": 4745,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 18,
+    "seconds": 2.59,
+    "t0": 1795532665.1,
+    "seq": 4746,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 25,
+    "seconds": 1.56,
+    "t0": 1795532666.3,
+    "seq": 4748,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 21,
+    "seconds": 5.67,
+    "t0": 1795532662.3,
+    "seq": 4742,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 18,
+    "seconds": 2.6,
+    "t0": 1795532666.3,
+    "seq": 4749,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 26,
+    "seconds": 1.51,
+    "t0": 1795532667.8,
+    "seq": 4751,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 19,
+    "seconds": 2.04,
+    "t0": 1795532667.7,
+    "seq": 4750,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 27,
+    "seconds": 1.21,
+    "t0": 1795532669.4,
+    "seq": 4754,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 19,
+    "seconds": 1.91,
+    "t0": 1795532669.0,
+    "seq": 4753,
+    "node": "jiuwen"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 18,
+    "seconds": 5.87,
+    "t0": 1795532665.1,
+    "seq": 4747,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 28,
+    "seconds": 1.08,
+    "t0": 1795532670.6,
+    "seq": 4756,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 20,
+    "seconds": 2.22,
+    "t0": 1795532669.8,
+    "seq": 4755,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 29,
+    "seconds": 1.05,
+    "t0": 1795532671.7,
+    "seq": 4759,
+    "node": "admin"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 19,
+    "seconds": 1.8,
+    "t0": 1795532671.0,
+    "seq": 4757,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 21,
+    "seconds": 1.59,
+    "t0": 1795532672.0,
+    "seq": 4760,
+    "node": "jiuwen"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 20,
+    "seconds": 1.57,
+    "t0": 1795532672.8,
+    "seq": 4762,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 30,
+    "seconds": 1.59,
+    "t0": 1795532672.8,
+    "seq": 4761,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 22,
+    "seconds": 2.06,
+    "t0": 1795532673.6,
+    "seq": 4763,
+    "node": "jiuwen"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 21,
+    "seconds": 5.32,
+    "t0": 1795532674.4,
+    "seq": 4764,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 22,
+    "seconds": 14.31,
+    "t0": 1795532668.0,
+    "seq": 4752,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 20,
+    "seconds": 12.94,
+    "t0": 1795532671.0,
+    "seq": 4758,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 23,
+    "seconds": 8.04,
+    "t0": 1795532682.3,
+    "seq": 4768,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 21,
+    "seconds": 7.46,
+    "t0": 1795532684.1,
+    "seq": 4769,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 22,
+    "seconds": 13.85,
+    "t0": 1795532679.7,
+    "seq": 4767,
+    "node": "admin"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 23,
+    "seconds": 2.51,
+    "t0": 1795532693.6,
+    "seq": 4772,
+    "node": "admin"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 24,
+    "seconds": 3.03,
+    "t0": 1795532696.1,
+    "seq": 4773,
+    "node": "admin"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 25,
+    "seconds": 3.21,
+    "t0": 1795532699.2,
+    "seq": 4774,
+    "node": "admin"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 26,
+    "seconds": 1.99,
+    "t0": 1795532702.5,
+    "seq": 4775,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 31,
+    "seconds": 38.45,
+    "t0": 1795532674.4,
+    "seq": 4765,
+    "node": "jiuwen"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 27,
+    "seconds": 19.22,
+    "t0": 1795532704.6,
+    "seq": 4776,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 24,
+    "seconds": 35.92,
+    "t0": 1795532690.4,
+    "seq": 4770,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 22,
+    "seconds": 35.84,
+    "t0": 1795532691.6,
+    "seq": 4771,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 28,
+    "seconds": 11.62,
+    "t0": 1795532723.8,
+    "seq": 4778,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 25,
+    "seconds": 12.6,
+    "t0": 1795532726.3,
+    "seq": 4779,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 23,
+    "seconds": 12.51,
+    "t0": 1795532727.6,
+    "seq": 4780,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 23,
+    "seconds": 65.17,
+    "t0": 1795532675.7,
+    "seq": 4766,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 26,
+    "seconds": 2.54,
+    "t0": 1795532738.9,
+    "seq": 4782,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 24,
+    "seconds": 2.47,
+    "t0": 1795532740.2,
+    "seq": 4783,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 27,
+    "seconds": 2.58,
+    "t0": 1795532741.6,
+    "seq": 4785,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 29,
+    "seconds": 9.12,
+    "t0": 1795532735.4,
+    "seq": 4781,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 25,
+    "seconds": 2.53,
+    "t0": 1795532742.7,
+    "seq": 4786,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 32,
+    "seconds": 33.36,
+    "t0": 1795532712.9,
+    "seq": 4777,
+    "node": "jiuwen"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 30,
+    "seconds": 1.75,
+    "t0": 1795532744.6,
+    "seq": 4788,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 28,
+    "seconds": 3.04,
+    "t0": 1795532744.2,
+    "seq": 4787,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 26,
+    "seconds": 3.0,
+    "t0": 1795532745.3,
+    "seq": 4789,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 29,
+    "seconds": 3.52,
+    "t0": 1795532747.4,
+    "seq": 4792,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 31,
+    "seconds": 5.12,
+    "t0": 1795532746.4,
+    "seq": 4791,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 24,
+    "seconds": 11.46,
+    "t0": 1795532740.9,
+    "seq": 4784,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 27,
+    "seconds": 4.85,
+    "t0": 1795532748.3,
+    "seq": 4793,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 33,
+    "seconds": 8.01,
+    "t0": 1795532746.2,
+    "seq": 4790,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 30,
+    "seconds": 3.75,
+    "t0": 1795532751.0,
+    "seq": 4794,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 25,
+    "seconds": 3.08,
+    "t0": 1795532752.4,
+    "seq": 4796,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 34,
+    "seconds": 3.7,
+    "t0": 1795532754.3,
+    "seq": 4798,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 28,
+    "seconds": 4.85,
+    "t0": 1795532753.1,
+    "seq": 4797,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 32,
+    "seconds": 6.54,
+    "t0": 1795532751.5,
+    "seq": 4795,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 26,
+    "seconds": 3.33,
+    "t0": 1795532755.6,
+    "seq": 4800,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 31,
+    "seconds": 5.45,
+    "t0": 1795532754.8,
+    "seq": 4799,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 35,
+    "seconds": 3.79,
+    "t0": 1795532758.0,
+    "seq": 4801,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 27,
+    "seconds": 3.81,
+    "t0": 1795532758.9,
+    "seq": 4804,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 36,
+    "seconds": 3.35,
+    "t0": 1795532761.8,
+    "seq": 4806,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 28,
+    "seconds": 3.61,
+    "t0": 1795532762.8,
+    "seq": 4807,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 37,
+    "seconds": 2.99,
+    "t0": 1795532765.1,
+    "seq": 4808,
+    "node": "jiuwen"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 33,
+    "seconds": 12.01,
+    "t0": 1795532758.2,
+    "seq": 4803,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 29,
+    "seconds": 5.78,
+    "t0": 1795532766.4,
+    "seq": 4809,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 29,
+    "seconds": 14.06,
+    "t0": 1795532758.1,
+    "seq": 4802,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 32,
+    "seconds": 12.82,
+    "t0": 1795532760.3,
+    "seq": 4805,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 38,
+    "seconds": 4.95,
+    "t0": 1795532768.2,
+    "seq": 4810,
+    "node": "jiuwen"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 34,
+    "seconds": 4.1,
+    "t0": 1795532770.3,
+    "seq": 4811,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 33,
+    "seconds": 2.33,
+    "t0": 1795532773.1,
+    "seq": 4814,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 35,
+    "seconds": 3.44,
+    "t0": 1795532774.5,
+    "seq": 4816,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 34,
+    "seconds": 4.28,
+    "t0": 1795532775.6,
+    "seq": 4817,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 30,
+    "seconds": 7.74,
+    "t0": 1795532772.2,
+    "seq": 4812,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 30,
+    "seconds": 7.77,
+    "t0": 1795532772.3,
+    "seq": 4813,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 39,
+    "seconds": 12.53,
+    "t0": 1795532773.3,
+    "seq": 4815,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 31,
+    "seconds": 6.03,
+    "t0": 1795532779.9,
+    "seq": 4820,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 32,
+    "seconds": 1.94,
+    "t0": 1795532786.0,
+    "seq": 4823,
+    "node": "admin"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 31,
+    "seconds": 8.14,
+    "t0": 1795532780.2,
+    "seq": 4821,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_optimizer",
+    "turn": 40,
+    "seconds": 3.9,
+    "t0": 1795532785.8,
+    "seq": 4822,
+    "node": "jiuwen"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 36,
+    "seconds": 11.97,
+    "t0": 1795532778.1,
+    "seq": 4818,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 35,
+    "seconds": 11.46,
+    "t0": 1795532779.8,
+    "seq": 4819,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 32,
+    "seconds": 3.24,
+    "t0": 1795532788.5,
+    "seq": 4825,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 36,
+    "seconds": 1.32,
+    "t0": 1795532791.3,
+    "seq": 4827,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 37,
+    "seconds": 2.35,
+    "t0": 1795532792.7,
+    "seq": 4829,
+    "node": "synco"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 38,
+    "seconds": 0.98,
+    "t0": 1795532795.2,
+    "seq": 4830,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_optimizer",
+    "turn": 33,
+    "seconds": 8.4,
+    "t0": 1795532788.0,
+    "seq": 4824,
+    "node": "admin"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 39,
+    "seconds": 2.72,
+    "t0": 1795532796.2,
+    "seq": 4831,
+    "node": "synco"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 37,
+    "seconds": 18.32,
+    "t0": 1795532790.0,
+    "seq": 4826,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 33,
+    "seconds": 17.68,
+    "t0": 1795532791.7,
+    "seq": 4828,
+    "node": "jiuwen"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 38,
+    "seconds": 3.14,
+    "t0": 1795532808.4,
+    "seq": 4833,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 34,
+    "seconds": 5.25,
+    "t0": 1795532809.4,
+    "seq": 4834,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 35,
+    "seconds": 1.16,
+    "t0": 1795532814.6,
+    "seq": 4836,
+    "node": "jiuwen"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 39,
+    "seconds": 4.84,
+    "t0": 1795532811.6,
+    "seq": 4835,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 36,
+    "seconds": 0.9,
+    "t0": 1795532815.8,
+    "seq": 4837,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket1_validator",
+    "turn": 40,
+    "seconds": 20.9,
+    "t0": 1795532798.9,
+    "seq": 4832,
+    "node": "admin"
+  },
+  {
+    "role": "global_shape_allocator",
+    "turn": 40,
+    "seconds": 4.94,
+    "t0": 1795532816.6,
+    "seq": 4838,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 37,
+    "seconds": 7.06,
+    "t0": 1795532816.7,
+    "seq": 4839,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 38,
+    "seconds": 2.13,
+    "t0": 1795532823.9,
+    "seq": 4840,
+    "node": "synco"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 39,
+    "seconds": 2.28,
+    "t0": 1795532826.2,
+    "seq": 4841,
+    "node": "jiuwen"
+  },
+  {
+    "role": "bucket2_validator",
+    "turn": 40,
+    "seconds": 2.59,
+    "t0": 1795532828.6,
+    "seq": 4842,
+    "node": "synco"
+  },
+  {
+    "role": "main",
+    "turn": 1,
+    "seconds": 2.47,
+    "t0": 1795532831.3,
+    "seq": 4843,
+    "node": "admin"
+  }
+]

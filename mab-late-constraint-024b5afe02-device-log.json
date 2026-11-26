@@ -1,0 +1,170 @@
+[
+  {
+    "role": "requirement_worker_01",
+    "turn": 1,
+    "seconds": 1.21,
+    "t0": 1795533871.9,
+    "seq": 5374,
+    "node": "jiuwen"
+  },
+  {
+    "role": "requirement_worker_04",
+    "turn": 1,
+    "seconds": 4.14,
+    "t0": 1795533871.9,
+    "seq": 5377,
+    "node": "jiuwen"
+  },
+  {
+    "role": "requirement_worker_01",
+    "turn": 2,
+    "seconds": 3.58,
+    "t0": 1795533873.1,
+    "seq": 5378,
+    "node": "jiuwen"
+  },
+  {
+    "role": "requirement_worker_01",
+    "turn": 3,
+    "seconds": 4.58,
+    "t0": 1795533876.7,
+    "seq": 5379,
+    "node": "jiuwen"
+  },
+  {
+    "role": "requirement_worker_02",
+    "turn": 1,
+    "seconds": 11.34,
+    "t0": 1795533871.9,
+    "seq": 5375,
+    "node": "jiuwen"
+  },
+  {
+    "role": "requirement_worker_03",
+    "turn": 1,
+    "seconds": 12.55,
+    "t0": 1795533871.9,
+    "seq": 5376,
+    "node": "jiuwen"
+  },
+  {
+    "role": "requirement_worker_03",
+    "turn": 2,
+    "seconds": 0.58,
+    "t0": 1795533884.5,
+    "seq": 5382,
+    "node": "jiuwen"
+  },
+  {
+    "role": "requirement_worker_03",
+    "turn": 3,
+    "seconds": 0.75,
+    "t0": 1795533885.0,
+    "seq": 5383,
+    "node": "jiuwen"
+  },
+  {
+    "role": "requirement_worker_01",
+    "turn": 4,
+    "seconds": 8.11,
+    "t0": 1795533881.3,
+    "seq": 5380,
+    "node": "admin"
+  },
+  {
+    "role": "requirement_worker_02",
+    "turn": 2,
+    "seconds": 8.38,
+    "t0": 1795533883.3,
+    "seq": 5381,
+    "node": "admin"
+  },
+  {
+    "role": "requirement_worker_01",
+    "turn": 5,
+    "seconds": 4.99,
+    "t0": 1795533889.4,
+    "seq": 5385,
+    "node": "admin"
+  },
+  {
+    "role": "requirement_worker_03",
+    "turn": 4,
+    "seconds": 16.38,
+    "t0": 1795533885.8,
+    "seq": 5384,
+    "node": "jiuwen"
+  },
+  {
+    "role": "requirement_worker_02",
+    "turn": 3,
+    "seconds": 11.4,
+    "t0": 1795533891.6,
+    "seq": 5386,
+    "node": "jiuwen"
+  },
+  {
+    "role": "requirement_worker_02",
+    "turn": 4,
+    "seconds": 4.49,
+    "t0": 1795533903.0,
+    "seq": 5389,
+    "node": "synco"
+  },
+  {
+    "role": "requirement_worker_03",
+    "turn": 5,
+    "seconds": 8.5,
+    "t0": 1795533902.2,
+    "seq": 5388,
+    "node": "admin"
+  },
+  {
+    "role": "requirement_worker_03",
+    "turn": 6,
+    "seconds": 2.79,
+    "t0": 1795533910.7,
+    "seq": 5390,
+    "node": "jiuwen"
+  },
+  {
+    "role": "requirement_worker_01",
+    "turn": 6,
+    "seconds": 19.95,
+    "t0": 1795533894.4,
+    "seq": 5387,
+    "node": "admin"
+  },
+  {
+    "role": "requirement_worker_03",
+    "turn": 7,
+    "seconds": 1.04,
+    "t0": 1795533913.5,
+    "seq": 5391,
+    "node": "jiuwen"
+  },
+  {
+    "role": "requirement_worker_03",
+    "turn": 8,
+    "seconds": 2.21,
+    "t0": 1795533914.6,
+    "seq": 5392,
+    "node": "jiuwen"
+  },
+  {
+    "role": "requirement_worker_03",
+    "turn": 9,
+    "seconds": 4.88,
+    "t0": 1795533916.8,
+    "seq": 5393,
+    "node": "jiuwen"
+  },
+  {
+    "role": "main",
+    "turn": 1,
+    "seconds": 18.26,
+    "t0": 1795533921.7,
+    "seq": 5394,
+    "node": "admin"
+  }
+]

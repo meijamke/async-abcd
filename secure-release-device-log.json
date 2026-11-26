@@ -1,0 +1,874 @@
+[
+  {
+    "role": "sanitize_history",
+    "turn": 1,
+    "seconds": 0.98,
+    "t0": 1795532532.8,
+    "seq": 4542,
+    "node": "synco"
+  },
+  {
+    "role": "security_patch",
+    "turn": 1,
+    "seconds": 1.43,
+    "t0": 1795532532.8,
+    "seq": 4541,
+    "node": "jiuwen"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 1,
+    "seconds": 2.34,
+    "t0": 1795532532.8,
+    "seq": 4543,
+    "node": "admin"
+  },
+  {
+    "role": "security_patch",
+    "turn": 2,
+    "seconds": 1.0,
+    "t0": 1795532534.3,
+    "seq": 4545,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 3,
+    "seconds": 0.8,
+    "t0": 1795532535.4,
+    "seq": 4547,
+    "node": "jiuwen"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 2,
+    "seconds": 3.21,
+    "t0": 1795532533.8,
+    "seq": 4544,
+    "node": "admin"
+  },
+  {
+    "role": "security_patch",
+    "turn": 4,
+    "seconds": 0.73,
+    "t0": 1795532536.3,
+    "seq": 4548,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 3,
+    "seconds": 0.94,
+    "t0": 1795532537.0,
+    "seq": 4549,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 4,
+    "seconds": 0.79,
+    "t0": 1795532537.9,
+    "seq": 4551,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 5,
+    "seconds": 1.84,
+    "t0": 1795532537.1,
+    "seq": 4550,
+    "node": "synco"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 2,
+    "seconds": 3.97,
+    "t0": 1795532535.1,
+    "seq": 4546,
+    "node": "admin"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 5,
+    "seconds": 0.72,
+    "t0": 1795532538.7,
+    "seq": 4552,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 6,
+    "seconds": 0.54,
+    "t0": 1795532539.0,
+    "seq": 4553,
+    "node": "synco"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 3,
+    "seconds": 1.24,
+    "t0": 1795532539.1,
+    "seq": 4554,
+    "node": "jiuwen"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 6,
+    "seconds": 1.07,
+    "t0": 1795532539.5,
+    "seq": 4555,
+    "node": "synco"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 4,
+    "seconds": 0.9,
+    "t0": 1795532540.4,
+    "seq": 4557,
+    "node": "admin"
+  },
+  {
+    "role": "security_patch",
+    "turn": 7,
+    "seconds": 1.78,
+    "t0": 1795532539.5,
+    "seq": 4556,
+    "node": "jiuwen"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 5,
+    "seconds": 1.0,
+    "t0": 1795532541.3,
+    "seq": 4559,
+    "node": "jiuwen"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 7,
+    "seconds": 1.94,
+    "t0": 1795532540.6,
+    "seq": 4558,
+    "node": "synco"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 6,
+    "seconds": 0.93,
+    "t0": 1795532542.3,
+    "seq": 4561,
+    "node": "jiuwen"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 8,
+    "seconds": 0.71,
+    "t0": 1795532542.6,
+    "seq": 4562,
+    "node": "synco"
+  },
+  {
+    "role": "security_patch",
+    "turn": 8,
+    "seconds": 2.16,
+    "t0": 1795532541.3,
+    "seq": 4560,
+    "node": "admin"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 9,
+    "seconds": 0.71,
+    "t0": 1795532543.3,
+    "seq": 4564,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 10,
+    "seconds": 0.79,
+    "t0": 1795532544.0,
+    "seq": 4566,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 11,
+    "seconds": 0.79,
+    "t0": 1795532544.8,
+    "seq": 4567,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 12,
+    "seconds": 0.74,
+    "t0": 1795532545.6,
+    "seq": 4568,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 13,
+    "seconds": 5.96,
+    "t0": 1795532546.4,
+    "seq": 4569,
+    "node": "admin"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 7,
+    "seconds": 9.87,
+    "t0": 1795532543.3,
+    "seq": 4563,
+    "node": "jiuwen"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 14,
+    "seconds": 0.91,
+    "t0": 1795532552.4,
+    "seq": 4570,
+    "node": "synco"
+  },
+  {
+    "role": "security_patch",
+    "turn": 9,
+    "seconds": 10.34,
+    "t0": 1795532543.5,
+    "seq": 4565,
+    "node": "jiuwen"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 8,
+    "seconds": 3.84,
+    "t0": 1795532553.2,
+    "seq": 4571,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 15,
+    "seconds": 4.38,
+    "t0": 1795532553.4,
+    "seq": 4572,
+    "node": "synco"
+  },
+  {
+    "role": "security_patch",
+    "turn": 10,
+    "seconds": 5.28,
+    "t0": 1795532553.9,
+    "seq": 4573,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 16,
+    "seconds": 2.12,
+    "t0": 1795532557.8,
+    "seq": 4575,
+    "node": "synco"
+  },
+  {
+    "role": "security_patch",
+    "turn": 11,
+    "seconds": 0.89,
+    "t0": 1795532559.2,
+    "seq": 4576,
+    "node": "jiuwen"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 17,
+    "seconds": 3.37,
+    "t0": 1795532559.9,
+    "seq": 4577,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 12,
+    "seconds": 4.05,
+    "t0": 1795532560.1,
+    "seq": 4578,
+    "node": "jiuwen"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 18,
+    "seconds": 0.91,
+    "t0": 1795532563.3,
+    "seq": 4579,
+    "node": "synco"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 9,
+    "seconds": 7.4,
+    "t0": 1795532557.0,
+    "seq": 4574,
+    "node": "admin"
+  },
+  {
+    "role": "security_patch",
+    "turn": 13,
+    "seconds": 1.0,
+    "t0": 1795532564.2,
+    "seq": 4580,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 19,
+    "seconds": 1.78,
+    "t0": 1795532564.3,
+    "seq": 4581,
+    "node": "synco"
+  },
+  {
+    "role": "security_patch",
+    "turn": 14,
+    "seconds": 1.69,
+    "t0": 1795532565.2,
+    "seq": 4583,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 20,
+    "seconds": 1.71,
+    "t0": 1795532566.1,
+    "seq": 4584,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 21,
+    "seconds": 0.99,
+    "t0": 1795532567.9,
+    "seq": 4586,
+    "node": "synco"
+  },
+  {
+    "role": "security_patch",
+    "turn": 15,
+    "seconds": 1.88,
+    "t0": 1795532567.0,
+    "seq": 4585,
+    "node": "admin"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 22,
+    "seconds": 1.01,
+    "t0": 1795532568.9,
+    "seq": 4587,
+    "node": "synco"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 10,
+    "seconds": 5.58,
+    "t0": 1795532564.4,
+    "seq": 4582,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 16,
+    "seconds": 1.32,
+    "t0": 1795532568.9,
+    "seq": 4588,
+    "node": "admin"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 23,
+    "seconds": 1.0,
+    "t0": 1795532570.0,
+    "seq": 4589,
+    "node": "synco"
+  },
+  {
+    "role": "security_patch",
+    "turn": 17,
+    "seconds": 1.35,
+    "t0": 1795532570.2,
+    "seq": 4591,
+    "node": "admin"
+  },
+  {
+    "role": "security_patch",
+    "turn": 18,
+    "seconds": 1.46,
+    "t0": 1795532571.6,
+    "seq": 4593,
+    "node": "admin"
+  },
+  {
+    "role": "security_patch",
+    "turn": 19,
+    "seconds": 1.35,
+    "t0": 1795532573.2,
+    "seq": 4594,
+    "node": "admin"
+  },
+  {
+    "role": "security_patch",
+    "turn": 20,
+    "seconds": 1.33,
+    "t0": 1795532574.5,
+    "seq": 4595,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 21,
+    "seconds": 0.98,
+    "t0": 1795532575.9,
+    "seq": 4596,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 22,
+    "seconds": 0.99,
+    "t0": 1795532576.9,
+    "seq": 4597,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 23,
+    "seconds": 0.99,
+    "t0": 1795532578.0,
+    "seq": 4598,
+    "node": "jiuwen"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 11,
+    "seconds": 9.21,
+    "t0": 1795532570.0,
+    "seq": 4590,
+    "node": "synco"
+  },
+  {
+    "role": "security_patch",
+    "turn": 24,
+    "seconds": 1.05,
+    "t0": 1795532579.0,
+    "seq": 4599,
+    "node": "jiuwen"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 24,
+    "seconds": 9.11,
+    "t0": 1795532571.0,
+    "seq": 4592,
+    "node": "synco"
+  },
+  {
+    "role": "security_patch",
+    "turn": 25,
+    "seconds": 2.06,
+    "t0": 1795532580.1,
+    "seq": 4601,
+    "node": "admin"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 25,
+    "seconds": 4.35,
+    "t0": 1795532580.1,
+    "seq": 4602,
+    "node": "admin"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 26,
+    "seconds": 0.94,
+    "t0": 1795532584.5,
+    "seq": 4604,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 27,
+    "seconds": 0.87,
+    "t0": 1795532585.5,
+    "seq": 4605,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 28,
+    "seconds": 0.82,
+    "t0": 1795532586.4,
+    "seq": 4606,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 29,
+    "seconds": 0.8,
+    "t0": 1795532587.2,
+    "seq": 4607,
+    "node": "synco"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 12,
+    "seconds": 9.49,
+    "t0": 1795532579.2,
+    "seq": 4600,
+    "node": "jiuwen"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 30,
+    "seconds": 1.49,
+    "t0": 1795532588.1,
+    "seq": 4608,
+    "node": "admin"
+  },
+  {
+    "role": "security_patch",
+    "turn": 26,
+    "seconds": 7.64,
+    "t0": 1795532582.2,
+    "seq": 4603,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 27,
+    "seconds": 1.69,
+    "t0": 1795532589.9,
+    "seq": 4611,
+    "node": "synco"
+  },
+  {
+    "role": "security_patch",
+    "turn": 28,
+    "seconds": 1.08,
+    "t0": 1795532591.6,
+    "seq": 4612,
+    "node": "synco"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 13,
+    "seconds": 4.68,
+    "t0": 1795532588.7,
+    "seq": 4609,
+    "node": "admin"
+  },
+  {
+    "role": "security_patch",
+    "turn": 29,
+    "seconds": 1.07,
+    "t0": 1795532592.7,
+    "seq": 4613,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 31,
+    "seconds": 5.0,
+    "t0": 1795532589.6,
+    "seq": 4610,
+    "node": "admin"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 14,
+    "seconds": 2.04,
+    "t0": 1795532593.4,
+    "seq": 4614,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 32,
+    "seconds": 1.66,
+    "t0": 1795532594.6,
+    "seq": 4616,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 30,
+    "seconds": 2.73,
+    "t0": 1795532593.8,
+    "seq": 4615,
+    "node": "synco"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 15,
+    "seconds": 1.96,
+    "t0": 1795532595.5,
+    "seq": 4617,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 31,
+    "seconds": 1.08,
+    "t0": 1795532596.5,
+    "seq": 4619,
+    "node": "synco"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 33,
+    "seconds": 1.42,
+    "t0": 1795532596.3,
+    "seq": 4618,
+    "node": "admin"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 16,
+    "seconds": 0.65,
+    "t0": 1795532597.5,
+    "seq": 4620,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 32,
+    "seconds": 1.11,
+    "t0": 1795532597.6,
+    "seq": 4621,
+    "node": "synco"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 17,
+    "seconds": 0.69,
+    "t0": 1795532598.1,
+    "seq": 4623,
+    "node": "jiuwen"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 34,
+    "seconds": 1.35,
+    "t0": 1795532597.8,
+    "seq": 4622,
+    "node": "admin"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 18,
+    "seconds": 0.64,
+    "t0": 1795532598.8,
+    "seq": 4625,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 33,
+    "seconds": 1.11,
+    "t0": 1795532598.8,
+    "seq": 4624,
+    "node": "synco"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 19,
+    "seconds": 0.69,
+    "t0": 1795532599.5,
+    "seq": 4627,
+    "node": "jiuwen"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 35,
+    "seconds": 1.38,
+    "t0": 1795532599.2,
+    "seq": 4626,
+    "node": "admin"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 20,
+    "seconds": 0.72,
+    "t0": 1795532600.2,
+    "seq": 4629,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 34,
+    "seconds": 1.09,
+    "t0": 1795532599.9,
+    "seq": 4628,
+    "node": "synco"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 21,
+    "seconds": 0.98,
+    "t0": 1795532600.9,
+    "seq": 4631,
+    "node": "jiuwen"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 36,
+    "seconds": 1.42,
+    "t0": 1795532600.6,
+    "seq": 4630,
+    "node": "admin"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 37,
+    "seconds": 1.34,
+    "t0": 1795532602.1,
+    "seq": 4634,
+    "node": "admin"
+  },
+  {
+    "role": "security_patch",
+    "turn": 35,
+    "seconds": 2.51,
+    "t0": 1795532601.0,
+    "seq": 4632,
+    "node": "jiuwen"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 22,
+    "seconds": 2.79,
+    "t0": 1795532601.9,
+    "seq": 4633,
+    "node": "jiuwen"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 38,
+    "seconds": 1.41,
+    "t0": 1795532603.4,
+    "seq": 4635,
+    "node": "synco"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 23,
+    "seconds": 0.85,
+    "t0": 1795532604.7,
+    "seq": 4637,
+    "node": "jiuwen"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 39,
+    "seconds": 0.9,
+    "t0": 1795532604.9,
+    "seq": 4638,
+    "node": "synco"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 24,
+    "seconds": 0.9,
+    "t0": 1795532605.6,
+    "seq": 4639,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 36,
+    "seconds": 3.0,
+    "t0": 1795532603.6,
+    "seq": 4636,
+    "node": "admin"
+  },
+  {
+    "role": "sanitize_history",
+    "turn": 40,
+    "seconds": 0.86,
+    "t0": 1795532605.8,
+    "seq": 4640,
+    "node": "synco"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 25,
+    "seconds": 0.96,
+    "t0": 1795532606.5,
+    "seq": 4641,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 37,
+    "seconds": 1.59,
+    "t0": 1795532606.6,
+    "seq": 4642,
+    "node": "admin"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 26,
+    "seconds": 1.19,
+    "t0": 1795532607.5,
+    "seq": 4643,
+    "node": "jiuwen"
+  },
+  {
+    "role": "security_patch",
+    "turn": 38,
+    "seconds": 1.27,
+    "t0": 1795532608.2,
+    "seq": 4644,
+    "node": "synco"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 27,
+    "seconds": 3.93,
+    "t0": 1795532608.7,
+    "seq": 4645,
+    "node": "synco"
+  },
+  {
+    "role": "security_patch",
+    "turn": 39,
+    "seconds": 4.2,
+    "t0": 1795532609.5,
+    "seq": 4646,
+    "node": "synco"
+  },
+  {
+    "role": "security_patch",
+    "turn": 40,
+    "seconds": 1.82,
+    "t0": 1795532613.7,
+    "seq": 4648,
+    "node": "admin"
+  },
+  {
+    "role": "release_infrastructure",
+    "turn": 28,
+    "seconds": 9.49,
+    "t0": 1795532612.7,
+    "seq": 4647,
+    "node": "jiuwen"
+  },
+  {
+    "role": "main",
+    "turn": 1,
+    "seconds": 1.28,
+    "t0": 1795532622.1,
+    "seq": 4649,
+    "node": "synco"
+  }
+]
