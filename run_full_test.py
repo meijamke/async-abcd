@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """完整正式测试：P1/P2 C/D + H C/D（各 1 轮，真实多轮 sandbox agent + admission 精确采设备 + prepare + 优化 daemon）。"""
 import json
@@ -48,16 +48,6 @@ def admin_engine(action):
     c.close()
 
 
-def run_p1p2(group):
-    print("==== P1/P2 组 %s ====" % group, flush=True)
-    subprocess.run([
-        VENV, "D:/PAIR测试全量说明/07_数据集替换方案/scripts/run_p1p2.py",
-        "--bank", "D:/PAIR测试全量说明/07_数据集替换方案/out/p1p2_150/query_bank.json",
-        "--group", group, "--base-url", "http://127.0.0.1:11434/v1",
-        "--out", "D:/PAIR测试全量说明/Async-ABCD/p1p2-%s-v2.jsonl" % group,
-    ], check=True)
-
-
 def run_h(group, out_dir):
     print("==== H 组 %s（20 case，真实多轮 sandbox agent）====" % group, flush=True)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -92,10 +82,8 @@ if __name__ == "__main__":
     prepare_all()
     # 2) C 组（停 admin）
     admin_engine("down")
-    run_p1p2("C")
     run_h("C", out_dir)
     # 3) D 组（恢复 admin）
     admin_engine("up")
-    run_p1p2("D")
     run_h("D", out_dir)
     print("==== 完整测试 C+D 全部完成 ====", flush=True)

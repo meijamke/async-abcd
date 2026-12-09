@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """B 组重测（admin 单设备直连）：P1/P2 B + H B。"""
 import json
@@ -14,16 +14,6 @@ from sandbox_agent import run_case_dag, set_direct, SANDBOX_ROOT
 CASES = "D:/PAIR测试全量说明/Async-ABCD/cases20.txt"
 VENV = "D:/Async-RBench/.venv/Scripts/python.exe"
 OUT_DIR = "D:/PAIR测试全量说明/Async-ABCD/full-v2"
-
-
-def run_p1p2():
-    print("==== P1/P2 组 B（直连 admin 11836）====", flush=True)
-    subprocess.run([
-        VENV, "D:/PAIR测试全量说明/07_数据集替换方案/scripts/run_p1p2.py",
-        "--bank", "D:/PAIR测试全量说明/07_数据集替换方案/out/p1p2_150/query_bank.json",
-        "--group", "B", "--base-url", "http://127.0.0.1:11836/v1",
-        "--out", "D:/PAIR测试全量说明/Async-ABCD/p1p2-B-v2.jsonl",
-    ], check=True)
 
 
 def run_h():
@@ -48,5 +38,4 @@ def run_h():
 
 if __name__ == "__main__":
     set_direct("admin")
-    run_p1p2()
     run_h()
