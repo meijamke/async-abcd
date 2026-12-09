@@ -9,11 +9,11 @@ import sys
 import time
 from collections import Counter
 
-sys.path.insert(0, "D:/PAIR测试全量说明/Async-test")
+sys.path.insert(0, "D:/PAIR测试全量说明/Async-ABCD")
 from sandbox_agent import run_case_dag, set_pair_order, SANDBOX_ROOT
 from prepare_engines import ssh, ensure_engine, warmup_verify
 
-CASES = "D:/PAIR测试全量说明/Async-test/cases20.txt"
+CASES = "D:/PAIR测试全量说明/Async-ABCD/cases20.txt"
 VENV = "D:/Async-RBench/.venv/Scripts/python.exe"
 NODE_META = [("jiuwen", "192.168.x.x", "jiuwen", "REDACTED"),
              ("synco", "192.168.x.x", "synco", "REDACTED"),
@@ -73,7 +73,7 @@ def run_p1p2(group):
         VENV, "D:/PAIR测试全量说明/07_数据集替换方案/scripts/run_p1p2.py",
         "--bank", "D:/PAIR测试全量说明/07_数据集替换方案/out/p1p2_150/query_bank.json",
         "--group", group, "--base-url", "http://127.0.0.1:11434/v1",
-        "--out", "D:/PAIR测试全量说明/Async-test/p1p2-%s-v3.jsonl" % group,
+        "--out", "D:/PAIR测试全量说明/Async-ABCD/p1p2-%s-v3.jsonl" % group,
     ], check=True)
 
 
@@ -101,7 +101,7 @@ def run_h(group, out_dir):
 
 
 def main():
-    out_dir = pathlib.Path("D:/PAIR测试全量说明/Async-test/ABCD")
+    out_dir = pathlib.Path("D:/PAIR测试全量说明/Async-ABCD/ABCD")
     out_dir.mkdir(parents=True, exist_ok=True)
     # A（只 jiuwen）
     set_eligible({"jiuwen"})

@@ -8,10 +8,10 @@ import subprocess
 import sys
 import time
 
-sys.path.insert(0, "D:/PAIR测试全量说明/Async-test")
+sys.path.insert(0, "D:/PAIR测试全量说明/Async-ABCD")
 from sandbox_agent import run_case_dag, SANDBOX_ROOT, MODEL
 
-CASES = "D:/PAIR测试全量说明/Async-test/cases20.txt"
+CASES = "D:/PAIR测试全量说明/Async-ABCD/cases20.txt"
 VENV = "D:/Async-RBench/.venv/Scripts/python.exe"
 
 
@@ -54,7 +54,7 @@ def run_p1p2(group):
         VENV, "D:/PAIR测试全量说明/07_数据集替换方案/scripts/run_p1p2.py",
         "--bank", "D:/PAIR测试全量说明/07_数据集替换方案/out/p1p2_150/query_bank.json",
         "--group", group, "--base-url", "http://127.0.0.1:11434/v1",
-        "--out", "D:/PAIR测试全量说明/Async-test/p1p2-%s-v2.jsonl" % group,
+        "--out", "D:/PAIR测试全量说明/Async-ABCD/p1p2-%s-v2.jsonl" % group,
     ], check=True)
 
 
@@ -86,7 +86,7 @@ def run_h(group, out_dir):
 
 
 if __name__ == "__main__":
-    out_dir = __import__("pathlib").Path("D:/PAIR测试全量说明/Async-test/full-v2")
+    out_dir = __import__("pathlib").Path("D:/PAIR测试全量说明/Async-ABCD/full-v2")
     # 1) prepare 3 台
     from prepare_engines import main as prepare_all
     prepare_all()

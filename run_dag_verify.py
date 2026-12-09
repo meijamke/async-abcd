@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """跑 DAG 派发 + 统计本次 LLM 调用的设备分布（通过 daemon job-id 增量）。"""
 import json
@@ -7,7 +7,7 @@ import sys
 import time
 from collections import Counter
 
-sys.path.insert(0, "D:/PAIR测试全量说明/Async-test")
+sys.path.insert(0, "D:/PAIR测试全量说明/Async-ABCD")
 import sandbox_agent as s
 
 DAEMON = ("127.0.0.1", 18700)

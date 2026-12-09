@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """A 组重测（synco 单设备）——续跑 H A（P1/P2 A 已完成，跳过）。"""
 import json
@@ -7,11 +7,11 @@ import sys
 import time
 from collections import Counter
 
-sys.path.insert(0, "D:/PAIR测试全量说明/Async-test")
+sys.path.insert(0, "D:/PAIR测试全量说明/Async-ABCD")
 from sandbox_agent import run_case_dag, set_direct, SANDBOX_ROOT
 
-CASES = "D:/PAIR测试全量说明/Async-test/cases20.txt"
-OUT = "D:/PAIR测试全量说明/Async-test/full-v2/h-A-results.json"
+CASES = "D:/PAIR测试全量说明/Async-ABCD/cases20.txt"
+OUT = "D:/PAIR测试全量说明/Async-ABCD/full-v2/h-A-results.json"
 
 
 def main():

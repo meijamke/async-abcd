@@ -1,11 +1,11 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """生成完整正式测试报告：P1/P2 A/B/C/D + H A/B/C/D（含 per-agent 设备耗时 + timeline）。"""
 import json
 import pathlib
 from collections import Counter, defaultdict
 
-BASE = pathlib.Path("D:/PAIR测试全量说明/Async-test")
+BASE = pathlib.Path("D:/PAIR测试全量说明/Async-ABCD")
 OLD_TRAces = pathlib.Path("D:/PAIR测试全量说明/traces")
 NODE = {"jiuwen": "#2a78d6", "synco": "#1baf7a", "admin": "#eb6834", "?": "#999"}
 
@@ -155,7 +155,7 @@ if __name__ == "__main__":
     p = p1p2()
     h = h_summary()
     tl = timeline_data()
-    out = pathlib.Path("D:/PAIR测试全量说明/Async-test/正式测试报告.html")
+    out = pathlib.Path("D:/PAIR测试全量说明/Async-ABCD/正式测试报告.html")
     out.write_text(render(p, h, tl), encoding="utf-8")
     print("wrote", out)
     print("P1/P2:", json.dumps(p, ensure_ascii=False))

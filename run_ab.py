@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """重测 A/B（A=synco 单设备直连、B=admin 单设备直连），按 C/D 方式（真实多轮 sandbox agent + P1/P2）。"""
 import json
@@ -8,10 +8,10 @@ import sys
 import time
 from collections import Counter
 
-sys.path.insert(0, "D:/PAIR测试全量说明/Async-test")
+sys.path.insert(0, "D:/PAIR测试全量说明/Async-ABCD")
 from sandbox_agent import run_case_dag, set_direct, SANDBOX_ROOT
 
-CASES = "D:/PAIR测试全量说明/Async-test/cases20.txt"
+CASES = "D:/PAIR测试全量说明/Async-ABCD/cases20.txt"
 VENV = "D:/Async-RBench/.venv/Scripts/python.exe"
 
 
@@ -21,7 +21,7 @@ def run_p1p2(group, base_url):
         VENV, "D:/PAIR测试全量说明/07_数据集替换方案/scripts/run_p1p2.py",
         "--bank", "D:/PAIR测试全量说明/07_数据集替换方案/out/p1p2_150/query_bank.json",
         "--group", group, "--base-url", base_url,
-        "--out", "D:/PAIR测试全量说明/Async-test/p1p2-%s-v2.jsonl" % group,
+        "--out", "D:/PAIR测试全量说明/Async-ABCD/p1p2-%s-v2.jsonl" % group,
     ], check=True)
 
 
@@ -50,7 +50,7 @@ def run_h(group, out_dir):
 
 if __name__ == "__main__":
     import pathlib
-    out_dir = pathlib.Path("D:/PAIR测试全量说明/Async-test/full-v2")
+    out_dir = pathlib.Path("D:/PAIR测试全量说明/Async-ABCD/full-v2")
     # A = synco 单设备
     set_direct("synco")
     run_p1p2("A", "http://127.0.0.1:11839/v1")

@@ -33,7 +33,7 @@ def main():
         except Exception:
             pass
         snap.update({"%s_ping" % name: ping, "%s_gpu" % name: gpu, "%s_cpu_high" % name: cpu})
-    with open("D:/PAIR测试全量说明/Async-test/干扰日志.jsonl", "a", encoding="utf-8") as f:
+    with open("D:/PAIR测试全量说明/Async-ABCD/干扰日志.jsonl", "a", encoding="utf-8") as f:
         f.write(json.dumps(snap, ensure_ascii=False) + "\n")
     print("snapshot:", json.dumps(snap, ensure_ascii=False))
 

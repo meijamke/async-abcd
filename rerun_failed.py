@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """补跑失败 case（用修好的 scheduledOn/choices 代码），并合并进结果文件。"""
 import json
@@ -7,7 +7,7 @@ import sys
 import time
 from collections import Counter
 
-sys.path.insert(0, "D:/PAIR测试全量说明/Async-test")
+sys.path.insert(0, "D:/PAIR测试全量说明/Async-ABCD")
 from sandbox_agent import run_case_dag, SANDBOX_ROOT
 from run_full_test import admin_engine
 
@@ -17,7 +17,7 @@ FAILED_D = ["mab-cross-app-artifact-2763fffe05"]
 
 
 def rerun_group(group, cases):
-    path = "D:/PAIR测试全量说明/Async-test/full-v2/h-%s-results.json" % group
+    path = "D:/PAIR测试全量说明/Async-ABCD/full-v2/h-%s-results.json" % group
     results = json.load(open(path, encoding="utf-8"))
     by_case = {r["case"]: r for r in results}
     for cid in cases:
