@@ -30,7 +30,7 @@ def admin_engine(action):
         run("pkill -f 'Ollama.app/Contents/Resources/ollama serve'; sleep 3")
         print("[admin] engine stopped", flush=True)
     else:
-        run('OLLAMA_HOST="127.0.0.1:11435" nohup /Applications/Ollama.app/Contents/Resources/ollama serve '
+        run('OLLAMA_HOST="127.0.0.1:11435" nohup "$HOME/Library/Application Support/Nvidia Corporation/Personal AI Router/engine-bin/ollama/Ollama.app/Contents/Resources/ollama" serve '
             '>/tmp/ollama-11435.log 2>&1 &')
         ok = False
         for _ in range(8):
